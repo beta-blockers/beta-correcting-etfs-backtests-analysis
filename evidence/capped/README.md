@@ -4,7 +4,7 @@ The portfolios hold US semiconductors, US IRA energy companies, US materials com
 
 | Question | Evidence |
 | --- | --- |
-| What did the fund and its comparisons earn each month? | [Monthly levels](selected_paths.csv) for the selected rules, their eligible baskets, sector funds and broad market. The US rows also include all six budgets and the nine-month restarts. |
+| What did the fund and its comparisons earn each month? | [Monthly charts in the report](https://beta-blockers.github.io/beta-correcting-etfs-backtests-analysis/#s08) and [monthly levels (CSV)](selected_paths.csv) for the selected rules, their eligible baskets, sector funds and broad market. The US rows also include all six budgets and the nine-month restarts. |
 | Which stocks qualified and what did the rules own? | [Company scores and prices at quarterly reviews](issuer_quarters.csv), [month-end issuer and cash targets](selected_holdings.csv), and the [materials decision register](materials_decisions.csv). |
 | How did nearby rules and other rosters perform? | [Rule variants](variants.csv), [runner-up comparisons](runner_up.csv), [matched rosters](matched_rosters.csv), and [selected omissions and restart](selected_checks.csv). [Additional checks](additional_checks.csv) include the later Cabot date. |
 | How sensitive were results to a company or start date? | [CHIPS omissions](chips_omissions.csv), [IRA omissions](ira_omissions.csv), [materials restarts](materials_restarts.csv) and [omissions](materials_omissions.csv), [Europe omissions](europe_omissions.csv), and combined-fund [restarts](combined_restarts.csv) and [omissions](combined_omissions.csv). |

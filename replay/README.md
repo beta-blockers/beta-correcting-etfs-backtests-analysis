@@ -6,7 +6,7 @@ Run `python3 verify.py --replay` from the repository root after initializing `re
 | --- | --- |
 | [data](data) | Financial statements, dated policy decisions, rates, award terms and materials prices used by the replay. |
 | [src/bta](src/bta) | As-of filtering, score calculations, portfolio accounting and return statistics. |
-| [Selected rules](studies/industrial-policy-strategies/comprehensive/return_choices.py) | The four capped policy accounts, combined US budgets and five selected sensitivity checks. |
+| [Selected rules](studies/industrial-policy-strategies/comprehensive/return_choices.py) | The four capped policy accounts, combined US budgets and five selected sensitivity checks. The [portfolio rules section](https://beta-blockers.github.io/beta-correcting-etfs-backtests-analysis/#s02) explains how stocks enter and leave the portfolios. |
 | [US allocation engine and inputs](studies/industrial-policy-strategies/us_allocations) | Frozen market prices, all-eligible targets and sector benchmarks used to trade and compare the six budgets. |
 | [vendor/replication](vendor/replication) | Shared replication engine and frozen market data at commit `50948d0afd2d8f0d8e8c689bcb7a6ef182d40860`. |
 

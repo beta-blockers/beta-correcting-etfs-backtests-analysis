@@ -1,6 +1,6 @@
 # Trading-protocol audit evidence
 
-The report's audit reference points here. This snapshot comes from revision `2648c4ebe3123398ef40ee622b8fc33282d7659b`. It covers a separate trading protocol with its own start dates, policy gates and weighting assumptions. Use [the capped results](../capped) to verify the main HTML tables.
+The [report’s references](https://beta-blockers.github.io/beta-correcting-etfs-backtests-analysis/#s09) link to this audit. This snapshot comes from revision `2648c4ebe3123398ef40ee622b8fc33282d7659b`. It covers a separate trading protocol with its own start dates, policy gates and weighting assumptions. Use [the capped results](../capped) to verify the main HTML tables.
 
 | Check | Evidence |
 | --- | --- |

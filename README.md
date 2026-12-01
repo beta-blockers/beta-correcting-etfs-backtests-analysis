@@ -24,4 +24,4 @@ The first command checks all 17 HTML tables and the embedded CSV from the deposi
 
 ## GitHub Pages
 
-The site source is `/docs` on `main`. The folder contains the standalone HTML and `.nojekyll`. In GitHub Pages settings, the publishing source is **Deploy from a branch**, with branch **main** and folder **/docs**. [Pages settings](https://github.com/beta-blockers/beta-correcting-etfs-backtests-analysis/settings/pages)
+GitHub Pages publishes the [report](https://beta-blockers.github.io/beta-correcting-etfs-backtests-analysis/) from `/docs` on `main`. Each run records the commit and the public URL in the [deployment history](https://github.com/beta-blockers/beta-correcting-etfs-backtests-analysis/actions/workflows/pages/pages-build-deployment).
