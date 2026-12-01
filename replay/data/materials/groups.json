@@ -1,0 +1,79 @@
+{
+ "USM": {
+  "source": "nxyziggy/pbt-etf branch USMaterialsPilot, commit a8c1ff4525d93e65660abf4e6a91253562e4dd32: the 26-company paper universe",
+  "pilot_register": "https://github.com/nxyziggy/pbt-etf/blob/a8c1ff4525d93e65660abf4e6a91253562e4dd32/us_materials_pilot/research/POLICY_RESEARCH.md",
+  "window_start": "2022-09-30",
+  "cost_bps": 10,
+  "baskets": {
+   "defense": {
+    "label": "Defense and Commerce critical-minerals awards",
+    "short": "Defense awards",
+    "etf": "REMX",
+    "etf_name": "VanEck Rare Earth and Strategic Metals ETF",
+    "tickers": [
+     "MP",
+     "USAR",
+     "UAMY",
+     "PPTA",
+     "GMTL",
+     "IPX",
+     "NB",
+     "TMQ",
+     "ELBM",
+     "AMPX"
+    ],
+    "budget": 0.38461538461538464
+   },
+   "energy": {
+    "label": "Energy Department grants and loans",
+    "short": "Energy Dept grants and loans",
+    "etf": "LIT",
+    "etf_name": "Global X Lithium & Battery Tech ETF",
+    "tickers": [
+     "LAC",
+     "ALB",
+     "IONR",
+     "ABAT",
+     "NVX",
+     "SLDP",
+     "CBT",
+     "CENX"
+    ],
+    "budget": 0.3076923076923077
+   },
+   "ira45x": {
+    "label": "Inflation Reduction Act production credit (Section 45X)",
+    "short": "IRA Section 45X",
+    "etf": "ICLN",
+    "etf_name": "iShares Global Clean Energy ETF",
+    "tickers": [
+     "AA",
+     "ENS",
+     "FLNC",
+     "ULBI"
+    ],
+    "budget": 0.15384615384615385
+   },
+   "nuclear": {
+    "label": "Energy Department nuclear-fuel contracts",
+    "short": "Nuclear fuel contracts",
+    "etf": "URA",
+    "etf_name": "Global X Uranium ETF",
+    "tickers": [
+     "LEU",
+     "BWXT",
+     "GEV",
+     "XE"
+    ],
+    "budget": 0.15384615384615385
+   }
+  },
+  "indirect": {},
+  "no_decision": {},
+  "clusters": {},
+  "no_price_series": [
+   "GMTL",
+   "XE"
+  ]
+ }
+}

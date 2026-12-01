@@ -1,0 +1,45 @@
+[us-gaap/CashAndCashEquivalentsAtCarryingValue] https://data.sec.gov/api/xbrl/companyconcept/CIK0001512228/us-gaap/CashAndCashEquivalentsAtCarryingValue.json
+# unit USD; fields end,val,form,filed; annual forms, earliest filing per end
+2016-06-30,4412000,10-K,2017-08-29
+2017-06-30,238000,10-K,2017-08-29
+2018-06-30,73000,10-K,2018-08-31
+2019-06-30,357000,10-K,2019-09-04
+2020-06-30,307000,10-K,2020-09-16
+2021-06-30,8626000,10-K,2021-09-08
+2021-09-08,7317000,10-K,2021-09-08
+2022-06-30,5280000,10-K,2022-09-06
+2023-06-30,2341000,10-K,2023-10-06
+2024-06-30,2012000,10-K,2024-09-23
+2025-06-30,25554000,10-K,2025-09-11
+[us-gaap/StockholdersEquity] https://data.sec.gov/api/xbrl/companyconcept/CIK0001512228/us-gaap/StockholdersEquity.json
+# unit USD; fields end,val,form,filed; annual forms, month-end dates, earliest filing per end
+2016-06-30,6194000,10-K,2017-08-29
+2017-06-30,2891000,10-K,2017-08-29
+2018-06-30,3193000,10-K,2018-08-31
+2019-06-30,4852000,10-K,2019-09-04
+2020-06-30,2641000,10-K,2020-09-16
+2021-06-30,13663000,10-K,2022-09-06
+2021-09-30,13263000,10-K/A,2022-10-31
+2021-12-31,14296000,10-K/A,2022-10-31
+2022-03-31,14368000,10-K/A,2022-10-31
+2022-06-30,19038000,10-K,2022-09-06
+2023-03-31,-11847000,10-K,2023-10-06
+2023-06-30,-10967000,10-K,2023-10-06
+2024-06-30,1000000,10-K,2024-09-23
+2025-06-30,28323000,10-K,2025-09-11
+2026-06-30,431240000,10-K,2026-09-25
+[dei/EntityCommonStockSharesOutstanding] https://data.sec.gov/api/xbrl/companyconcept/CIK0001512228/dei/EntityCommonStockSharesOutstanding.json
+# fields end,val,form,filed; end is the cover-page date; annual forms and amendments
+2017-08-29,202841546,10-K,2017-08-29
+2018-08-30,214957380,10-K,2018-08-31
+2019-09-03,234293107,10-K,2019-09-04
+2020-09-16,238035090,10-K,2020-09-16
+2021-09-08,258683308,10-K,2021-09-08
+2022-09-06,278127688,10-K,2022-09-06
+2022-09-06,278127688,10-K/A,2022-10-31
+2023-10-06,32913419,10-K,2023-10-06
+2024-09-20,38660244,10-K,2024-09-23
+2025-09-11,77757089,10-K,2025-09-11
+2026-09-25,145849630,10-K,2026-09-25
+[us-gaap/ResearchAndDevelopmentExpense] https://data.sec.gov/api/xbrl/companyconcept/CIK0001512228/us-gaap/ResearchAndDevelopmentExpense.json
+# no such fact for this company (the request failed with a client error): zero R&D

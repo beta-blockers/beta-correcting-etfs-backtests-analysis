@@ -1,0 +1,7 @@
+universe,region,gate,case,dropped,launch,first_insufficient_date,covered,required,status
+EU,EU,binding,next_month,,2023-03-31,2023-06-30,3,4,incomplete: reduced engine requires four covered companies
+EU,EU,binding,direct_safe,,2023-03-31,2023-06-30,3,4,incomplete: reduced engine requires four covered companies
+EU,EU,binding,supplier_same_window,,2023-03-31,2023-06-30,3,4,incomplete: reduced engine requires four covered companies
+EU,EU,announced,next_month,,2023-03-31,2023-06-30,3,4,incomplete: reduced engine requires four covered companies
+EU,EU,announced,direct_safe,,2023-03-31,2023-06-30,3,4,incomplete: reduced engine requires four covered companies
+EU,EU,announced,supplier_same_window,,2023-03-31,2023-06-30,3,4,incomplete: reduced engine requires four covered companies

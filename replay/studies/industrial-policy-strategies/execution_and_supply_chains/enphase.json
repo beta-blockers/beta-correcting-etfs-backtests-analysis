@@ -1,0 +1,80 @@
+[
+  {
+    "date": "2023-10-26",
+    "quarter": "2023 third",
+    "us_microinverter_shipments": 531000,
+    "url": "https://newsroom.enphase.com/static-files/13399160-f14c-47b3-9146-1bf66c460563"
+  },
+  {
+    "date": "2024-02-06",
+    "quarter": "2023 fourth",
+    "us_microinverter_shipments": 913000,
+    "url": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-fourth-quarter-2023"
+  },
+  {
+    "date": "2024-04-23",
+    "quarter": "2024 first",
+    "us_microinverter_shipments": 506000,
+    "url": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-first-quarter-2024"
+  },
+  {
+    "date": "2024-07-23",
+    "quarter": "2024 second",
+    "us_microinverter_shipments": 574000,
+    "url": "https://newsroom.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-second-quarter-2024"
+  },
+  {
+    "date": "2024-10-22",
+    "quarter": "2024 third",
+    "us_microinverter_shipments": 1176000,
+    "url": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-third-quarter-2024"
+  },
+  {
+    "date": "2025-02-04",
+    "quarter": "2024 fourth",
+    "us_microinverter_shipments": 1690000,
+    "url": "https://newsroom.enphase.com/static-files/240506ec-e2d7-46ae-a66c-60f5b3b27817"
+  },
+  {
+    "date": "2025-04-22",
+    "quarter": "2025 first",
+    "us_microinverter_shipments": 1210000,
+    "url": "https://newsroom.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-first-quarter-2025"
+  },
+  {
+    "date": "2025-07-22",
+    "quarter": "2025 second",
+    "us_microinverter_shipments": 1410000,
+    "url": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-second-quarter-2025"
+  },
+  {
+    "date": "2025-10-28",
+    "quarter": "2025 third",
+    "us_microinverter_shipments": 1530000,
+    "url": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-third-quarter-2025"
+  },
+  {
+    "date": "2026-02-03",
+    "quarter": "2025 fourth",
+    "us_microinverter_shipments": 1310000,
+    "url": "https://newsroom.enphase.com/static-files/356c93d7-fa8b-40c3-ac98-5900c35c772e"
+  },
+  {
+    "date": "2026-04-28",
+    "quarter": "2026 first",
+    "us_microinverter_shipments": 1390000,
+    "url": "https://newsroom.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-first-quarter-2026"
+  },
+  {
+    "date": "2026-07-28",
+    "quarter": "2026 second",
+    "us_microinverter_shipments": null,
+    "url": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-second-quarter-2026"
+  },
+  {
+    "date": "2026-10-27",
+    "quarter": "2026 third",
+    "us_microinverter_shipments": null,
+    "url": "https://newsroom.enphase.com/news-releases/news-release-details/enphase-energy-reports-financial-results-third-quarter-2026/"
+  }
+]

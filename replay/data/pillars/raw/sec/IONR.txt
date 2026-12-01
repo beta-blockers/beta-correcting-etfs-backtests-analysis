@@ -1,0 +1,31 @@
+[ifrs-full/CashAndCashEquivalents] https://data.sec.gov/api/xbrl/companyconcept/CIK0001896084/ifrs-full/CashAndCashEquivalents.json
+# fields end,val,unit,form,filed; annual forms, earliest filing per end and unit
+2019-06-30,48604000,AUD,20-F,2022-10-21
+2020-06-30,38268000,AUD,20-F,2022-10-21
+2021-06-30,83078000,AUD,20-F,2022-10-21
+2022-06-30,136568000,AUD,20-F,2022-10-21
+2023-06-30,52709000,USD,20-F,2023-10-27
+2024-06-30,35715000,USD,20-F,2024-10-22
+2025-06-30,25059000,USD,20-F,2025-10-22
+[ifrs-full/Equity] https://data.sec.gov/api/xbrl/companyconcept/CIK0001896084/ifrs-full/Equity.json
+# fields end,val,unit,form,filed; annual forms, month-end dates, earliest filing per end and unit
+2019-06-30,95655000,AUD,20-F,2022-10-21
+2020-06-30,130046000,AUD,20-F,2022-10-21
+2020-06-30,98545000,USD,20-F,2023-10-27
+2021-06-30,191055000,AUD,20-F,2022-10-21
+2021-06-30,143678000,USD,20-F,2023-10-27
+2022-06-30,295396000,AUD,20-F,2022-10-21
+2022-06-30,203699000,USD,20-F,2023-10-27
+2023-06-30,197399000,USD,20-F,2023-10-27
+2024-06-30,218221000,USD,20-F,2024-10-22
+2025-06-30,230298000,USD,20-F,2025-10-22
+[dei/EntityCommonStockSharesOutstanding] https://data.sec.gov/api/xbrl/companyconcept/CIK0001896084/dei/EntityCommonStockSharesOutstanding.json
+# fields end,val,form,filed; end is the cover-page date; annual forms and amendments
+2022-06-30,2091299420,20-F,2022-10-21
+2023-06-30,2098818267,20-F,2023-10-27
+2024-06-30,2325614708,20-F,2024-10-22
+2024-06-30,2325614708,20-F/A,2024-10-23
+2025-06-30,2608172516,20-F,2025-10-22
+2025-12-31,2674633957,20-F,2026-04-29
+[ifrs-full/ResearchAndDevelopmentExpense] https://data.sec.gov/api/xbrl/companyconcept/CIK0001896084/ifrs-full/ResearchAndDevelopmentExpense.json
+# no such fact for this company (the request failed with a client error): zero R&D

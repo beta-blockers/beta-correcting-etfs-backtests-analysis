@@ -1,0 +1,40 @@
+[us-gaap/CashAndCashEquivalentsAtCarryingValue] https://data.sec.gov/api/xbrl/companyconcept/CIK0000949157/us-gaap/CashAndCashEquivalentsAtCarryingValue.json
+# unit USD; fields end,val,form,filed; annual forms, earliest filing per end
+2016-12-31,132403000,10-K,2017-03-14
+2017-12-31,167211000,10-K,2018-02-28
+2018-12-31,38900000,10-K,2019-02-28
+2019-12-31,38900000,10-K,2020-02-27
+2020-12-31,81600000,10-K,2021-03-04
+2021-12-31,29000000,10-K,2022-02-25
+2022-12-31,54300000,10-K,2023-02-27
+2023-12-31,88800000,10-K,2024-03-15
+2024-12-31,32900000,10-K,2025-03-03
+2025-12-31,134200000,10-K,2026-03-03
+[us-gaap/StockholdersEquity] https://data.sec.gov/api/xbrl/companyconcept/CIK0000949157/us-gaap/StockholdersEquity.json
+# unit USD; fields end,val,form,filed; annual forms, month-end dates, earliest filing per end
+2016-12-31,756655000,10-K,2017-03-14
+2017-12-31,829643000,10-K,2018-02-28
+2018-12-31,762200000,10-K,2019-02-28
+2019-12-31,675000000,10-K,2020-02-27
+2020-12-31,546100000,10-K,2021-03-04
+2021-12-31,421000000,10-K,2022-02-25
+2022-12-31,399300000,10-K,2023-02-27
+2023-12-31,355600000,10-K,2024-03-15
+2024-12-31,694400000,10-K,2025-03-03
+2025-12-31,805600000,10-K,2026-03-03
+[dei/EntityCommonStockSharesOutstanding] https://data.sec.gov/api/xbrl/companyconcept/CIK0000949157/dei/EntityCommonStockSharesOutstanding.json
+# fields end,val,form,filed; end is the cover-page date; annual forms and amendments
+2016-02-29,87038050,10-K,2016-03-07
+2017-03-01,87256897,10-K,2017-03-14
+2017-03-01,87256897,10-K,2017-03-16
+2018-02-23,87562526,10-K,2018-02-28
+2019-02-14,88103440,10-K,2019-02-28
+2020-02-20,89185661,10-K,2020-02-27
+2021-02-18,90055797,10-K,2021-03-04
+2022-02-24,91231611,10-K,2022-02-25
+2023-02-23,92323978,10-K,2023-02-27
+2024-03-14,92695933,10-K,2024-03-15
+2025-02-27,92293344,10-K,2025-03-03
+2026-02-24,98974047,10-K,2026-03-03
+[us-gaap/ResearchAndDevelopmentExpense] https://data.sec.gov/api/xbrl/companyconcept/CIK0000949157/us-gaap/ResearchAndDevelopmentExpense.json
+# no such fact for this company (the request failed with a client error): zero R&D

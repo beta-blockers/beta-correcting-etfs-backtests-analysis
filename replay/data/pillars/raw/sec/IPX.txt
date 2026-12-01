@@ -1,0 +1,31 @@
+[ifrs-full/CashAndCashEquivalents] https://data.sec.gov/api/xbrl/companyconcept/CIK0001898601/ifrs-full/CashAndCashEquivalents.json
+# fields end,val,unit,form,filed; annual forms, earliest filing per end and unit
+2020-07-19,0,USD,20-F,2022-08-26
+2021-06-30,1697904,USD,20-F,2022-08-26
+2022-06-30,5672551,USD,20-F,2022-08-26
+2023-06-30,11937941,USD,20-F,2023-09-18
+2024-06-30,33157356,USD,20-F,2024-10-30
+2025-06-30,54814125,USD,20-F,2025-10-14
+[ifrs-full/Equity] https://data.sec.gov/api/xbrl/companyconcept/CIK0001898601/ifrs-full/Equity.json
+# fields end,val,unit,form,filed; annual forms, month-end dates, earliest filing per end and unit
+2021-06-30,1760120,USD,20-F,2022-08-26
+2022-06-30,7419719,USD,20-F,2022-08-26
+2023-06-30,20563228,USD,20-F,2023-09-18
+2024-06-30,51339595,USD,20-F,2024-10-30
+2025-06-30,92443999,USD,20-F,2025-10-14
+[dei/EntityCommonStockSharesOutstanding] https://data.sec.gov/api/xbrl/companyconcept/CIK0001898601/dei/EntityCommonStockSharesOutstanding.json
+# fields end,val,form,filed; end is the cover-page date; annual forms and amendments
+2022-06-30,140288491,20-F,2022-08-26
+2022-06-30,140288491,20-F/A,2023-05-30
+2023-06-30,193493973,20-F,2023-09-18
+2023-06-30,193493973,20-F/A,2024-02-20
+2024-06-30,257244759,20-F,2024-10-30
+2025-06-30,319927854,20-F,2025-10-14
+2026-06-30,339384066,20-F,2026-09-29
+[ifrs-full/ResearchAndDevelopmentExpense] https://data.sec.gov/api/xbrl/companyconcept/CIK0001898601/ifrs-full/ResearchAndDevelopmentExpense.json
+# fields start,end,val,unit,form,filed; annual forms, 170-380 day periods, earliest filing per period and unit
+2020-07-20,2021-06-30,581200,USD,20-F,2022-08-26
+2021-07-01,2022-06-30,3205162,USD,20-F,2022-08-26
+2022-07-01,2023-06-30,5600653,USD,20-F,2023-09-18
+2023-07-01,2024-06-30,8712610,USD,20-F,2024-10-30
+2024-07-01,2025-06-30,12748973,USD,20-F,2025-10-14

@@ -1,0 +1,63 @@
+region,gate,ticker,basket,decision,tier,public_date,first_month_end_covered,first_quarterly_review
+US,binding,AMAT,chips,Indirect: eligible while TSM is,indirect,2024-11-15,2024-11-30,2024-12-31
+US,binding,BE,ira,Section 48C credit allocation,binding,2024-04-08,2024-04-30,2024-06-30
+US,binding,ENPH,ira,Section 45X credits recognised in reported results,binding,2023-07-27,2023-07-31,2023-09-30
+US,binding,ETN,ira,none found,,,,
+US,binding,FSLR,ira,Section 45X credits recognised in filed accounts,binding,2023-04-27,2023-04-30,2023-06-30
+US,binding,GEV,ira,Section 45X credits recognised (Form 10),binding,2024-02-15,2024-05-31,2024-06-30
+US,binding,GFS,chips,Final award,binding,2024-11-20,2024-11-30,2024-12-31
+US,binding,INTC,chips,Final award,binding,2024-11-26,2024-11-30,2024-12-31
+US,binding,LIN,ira,none found,,,,
+US,binding,LRCX,chips,Indirect: eligible while TSM is,indirect,2024-11-15,2024-11-30,2024-12-31
+US,binding,MCHP,chips,none found,,,,
+US,binding,MU,chips,Final award,binding,2024-12-10,2024-12-31,2024-12-31
+US,binding,NEE,ira,IRA tax-credit transfer agreements disclosed,binding,2023-10-24,2023-10-31,2023-12-31
+US,binding,PLUG,ira,DOE loan guarantee closed,binding,2025-01-16,2025-01-31,2025-03-31
+US,binding,TSM,chips,Final award,binding,2024-11-15,2024-11-30,2024-12-31
+US,binding,TXN,chips,Final award,binding,2024-12-20,2024-12-31,2024-12-31
+US,announced,AMAT,chips,Indirect: eligible while MCHP is,indirect,2024-01-04,2024-01-31,2024-03-31
+US,announced,BE,ira,Section 48C credit allocation,binding,2024-04-08,2024-04-30,2024-06-30
+US,announced,ENPH,ira,Section 45X credits recognised in reported results,binding,2023-07-27,2023-07-31,2023-09-30
+US,announced,ETN,ira,none found,,,,
+US,announced,FSLR,ira,Section 45X credits recognised in filed accounts,binding,2023-04-27,2023-04-30,2023-06-30
+US,announced,GEV,ira,Section 45X credits recognised (Form 10),binding,2024-02-15,2024-05-31,2024-06-30
+US,announced,GFS,chips,Non-binding preliminary memorandum of terms,announced,2024-02-19,2024-02-29,2024-03-31
+US,announced,INTC,chips,Non-binding preliminary memorandum of terms,announced,2024-03-20,2024-03-31,2024-03-31
+US,announced,LIN,ira,none found,,,,
+US,announced,LRCX,chips,Indirect: eligible while MCHP is,indirect,2024-01-04,2024-01-31,2024-03-31
+US,announced,MCHP,chips,Non-binding preliminary memorandum of terms,announced,2024-01-04,2024-01-31,2024-03-31
+US,announced,MU,chips,Non-binding preliminary memorandum of terms,announced,2024-04-25,2024-04-30,2024-06-30
+US,announced,NEE,ira,IRA tax-credit transfer agreements disclosed,binding,2023-10-24,2023-10-31,2023-12-31
+US,announced,PLUG,ira,DOE conditional commitment for a loan guarantee,announced,2024-05-14,2024-05-31,2024-06-30
+US,announced,TSM,chips,Non-binding preliminary memorandum of terms,announced,2024-04-08,2024-04-30,2024-06-30
+US,announced,TXN,chips,Non-binding preliminary memorandum of terms,announced,2024-08-16,2024-08-31,2024-09-30
+EU,binding,AIR.PA,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,binding,ALFEN.AS,green,none found,,,,
+EU,binding,AMS.SW,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,binding,ASML,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,binding,EDF.PA,green,Commission approval of EUR 50m French R&D aid for the Nuward SMR,binding,2022-12-07,2022-12-31,2022-12-31
+EU,binding,ENEL.MI,green,EU Innovation Fund grant agreement signed,binding,2022-04-01,2022-04-30,2022-06-30
+EU,binding,ENR.DE,green,Federal counter-guarantee of EUR 7.5bn granted,binding,2023-11-14,2023-11-30,2023-12-31
+EU,binding,IFX.DE,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,binding,NEL.OL,green,none found,,,,
+EU,binding,NXPI,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,binding,ORSTED.CO,green,Commission approval of the hydrogen IPCEI Hy2Tech,binding,2022-07-15,2022-07-31,2022-09-30
+EU,binding,SAF.PA,industrial_semis,none found,,,,
+EU,binding,STMPA.PA,industrial_semis,Commission approval of EUR 292.5m Italian grant,binding,2022-10-05,2022-10-31,2022-12-31
+EU,binding,VIE.PA,green,none found,,,,
+EU,binding,VWS.CO,green,none found,,,,
+EU,announced,AIR.PA,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,announced,ALFEN.AS,green,none found,,,,
+EU,announced,AMS.SW,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,announced,ASML,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,announced,EDF.PA,green,Commission approval of EUR 50m French R&D aid for the Nuward SMR,binding,2022-12-07,2022-12-31,2022-12-31
+EU,announced,ENEL.MI,green,EU Innovation Fund grant agreement signed,binding,2022-04-01,2022-04-30,2022-06-30
+EU,announced,ENR.DE,green,Federal counter-guarantee of EUR 7.5bn granted,binding,2023-11-14,2023-11-30,2023-12-31
+EU,announced,IFX.DE,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,announced,NEL.OL,green,EU Innovation Fund grant of up to EUR 135m announced,announced,2024-10-22,2024-10-31,2024-12-31
+EU,announced,NXPI,industrial_semis,Commission approval of the IPCEI ME/CT,binding,2023-06-08,2023-06-30,2023-06-30
+EU,announced,ORSTED.CO,green,Commission approval of the hydrogen IPCEI Hy2Tech,binding,2022-07-15,2022-07-31,2022-09-30
+EU,announced,SAF.PA,industrial_semis,none found,,,,
+EU,announced,STMPA.PA,industrial_semis,Commission approval of EUR 292.5m Italian grant,binding,2022-10-05,2022-10-31,2022-12-31
+EU,announced,VIE.PA,green,none found,,,,
+EU,announced,VWS.CO,green,none found,,,,

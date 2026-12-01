@@ -1,0 +1,48 @@
+[us-gaap/CashAndCashEquivalentsAtCarryingValue] https://data.sec.gov/api/xbrl/companyconcept/CIK0001576873/us-gaap/CashAndCashEquivalentsAtCarryingValue.json
+# unit USD; fields end,val,form,filed; annual forms, earliest filing per end
+2016-09-30,90040,10-K,2016-12-30
+2017-09-30,9141,10-K,2018-01-18
+2018-09-30,122769,10-K,2018-12-31
+2019-09-30,7371,10-K,2019-12-27
+2020-06-30,829924,10-K,2021-10-13
+2021-06-30,12843502,10-K,2021-10-13
+2022-06-30,28989166,10-K,2022-09-12
+2023-06-30,2320149,10-K,2023-09-28
+2024-06-30,7001786,10-K,2024-09-23
+2025-06-30,7474304,10-K,2025-09-18
+2026-06-30,49519474,10-K,2026-09-14
+[us-gaap/StockholdersEquity] https://data.sec.gov/api/xbrl/companyconcept/CIK0001576873/us-gaap/StockholdersEquity.json
+# unit USD; fields end,val,form,filed; annual forms, month-end dates, earliest filing per end
+2016-09-30,-518993,10-K,2016-12-30
+2017-09-30,-1266005,10-K,2018-01-18
+2018-09-30,-2432512,10-K,2018-12-31
+2019-09-30,-4787462,10-K,2019-12-27
+2020-06-30,-4940504,10-K,2021-10-13
+2021-06-30,19440605,10-K,2021-10-13
+2022-06-30,49634059,10-K,2022-09-12
+2023-06-30,61214484,10-K,2023-09-28
+2024-06-30,61467640,10-K,2024-09-23
+2025-06-30,70599023,10-K,2025-09-18
+2026-06-30,126386111,10-K,2026-09-14
+[dei/EntityCommonStockSharesOutstanding] https://data.sec.gov/api/xbrl/companyconcept/CIK0001576873/dei/EntityCommonStockSharesOutstanding.json
+# fields end,val,form,filed; end is the cover-page date; annual forms and amendments
+2016-12-07,59136943,10-K,2016-12-30
+2017-03-31,67778696,10-K,2018-01-18
+2018-01-12,78778696,10-K,2018-01-18
+2018-12-18,102114239,10-K,2018-12-31
+2019-12-20,166234301,10-K,2019-12-27
+2020-09-28,451686173,10-KT/A,2020-10-02
+2021-10-07,630787717,10-K,2021-10-13
+2022-09-09,644138631,10-K,2022-09-12
+2023-09-26,46254354,10-K,2023-09-28
+2024-09-18,72048442,10-K,2024-09-23
+2025-09-15,118046888,10-K,2025-09-18
+2026-09-08,142577758,10-K,2026-09-14
+[us-gaap/ResearchAndDevelopmentExpense] https://data.sec.gov/api/xbrl/companyconcept/CIK0001576873/us-gaap/ResearchAndDevelopmentExpense.json
+# unit USD; fields start,end,val,form,filed; annual forms, 350-380 day periods, earliest filing per period
+2020-07-01,2021-06-30,857585,10-K,2022-09-12
+2021-07-01,2022-06-30,963390,10-K,2022-09-12
+2022-07-01,2023-06-30,7703895,10-K,2023-09-28
+2023-07-01,2024-06-30,14325681,10-K,2024-09-23
+2024-07-01,2025-06-30,8470161,10-K,2025-09-18
+2025-07-01,2026-06-30,17871542,10-K,2026-09-14

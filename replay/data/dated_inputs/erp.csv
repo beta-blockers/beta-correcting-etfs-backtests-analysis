@@ -1,0 +1,10 @@
+year,implied_erp_pct,source_url,note
+2018,5.08,https://sgp.gurufocus.com/economic_indicators/6038/usa-total-equity-risk-premium,start of year; Damodaran Online via GuruFocus history table
+2019,5.96,https://sgp.gurufocus.com/economic_indicators/6038/usa-total-equity-risk-premium,start of year; Damodaran Online via GuruFocus history table
+2020,5.20,https://sgp.gurufocus.com/economic_indicators/6038/usa-total-equity-risk-premium,start of year; Damodaran Online via GuruFocus history table
+2021,4.72,https://sgp.gurufocus.com/economic_indicators/6038/usa-total-equity-risk-premium,start of year; Damodaran Online via GuruFocus history table
+2022,4.24,https://aswathdamodaran.blogspot.com/2023/01/data-update-2-for-2023-rocky-year-for.html,start of year; stated in the post and in the GuruFocus table
+2023,5.94,https://aswathdamodaran.blogspot.com/2023/01/data-update-2-for-2023-rocky-year-for.html,start of year; stated in the post and in the GuruFocus table
+2024,4.60,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html,start of year (row for year-end 2023)
+2025,4.33,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html,start of year (row for year-end 2024)
+2026,4.23,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html,start of year (row for year-end 2025); also stated in the March 2026 blog post

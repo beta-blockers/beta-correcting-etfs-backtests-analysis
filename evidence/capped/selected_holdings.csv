@@ -1,0 +1,1513 @@
+scope,policy,rule,date,ticker,weight
+standalone,CHIPS,improvement_q75,2024-12-31,LRCX,0.35
+standalone,CHIPS,improvement_q75,2024-12-31,TSM,0.35
+standalone,CHIPS,improvement_q75,2024-12-31,CASH,0.30000000000000004
+standalone,CHIPS,improvement_q75,2025-01-31,LRCX,0.35
+standalone,CHIPS,improvement_q75,2025-01-31,TSM,0.35
+standalone,CHIPS,improvement_q75,2025-01-31,CASH,0.30000000000000004
+standalone,CHIPS,improvement_q75,2025-02-28,LRCX,0.35
+standalone,CHIPS,improvement_q75,2025-02-28,TSM,0.35
+standalone,CHIPS,improvement_q75,2025-02-28,CASH,0.30000000000000004
+standalone,CHIPS,improvement_q75,2025-03-31,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-03-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-03-31,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-03-31,CASH,0
+standalone,CHIPS,improvement_q75,2025-04-30,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-04-30,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-04-30,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-04-30,CASH,0
+standalone,CHIPS,improvement_q75,2025-05-31,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-05-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-05-31,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-05-31,CASH,0
+standalone,CHIPS,improvement_q75,2025-06-30,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-06-30,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-06-30,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-06-30,CASH,0
+standalone,CHIPS,improvement_q75,2025-07-31,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-07-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-07-31,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-07-31,CASH,0
+standalone,CHIPS,improvement_q75,2025-08-31,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-08-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-08-31,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-08-31,CASH,0
+standalone,CHIPS,improvement_q75,2025-09-30,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-09-30,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-09-30,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-09-30,CASH,0
+standalone,CHIPS,improvement_q75,2025-10-31,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-10-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-10-31,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-10-31,CASH,0
+standalone,CHIPS,improvement_q75,2025-11-30,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-11-30,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-11-30,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-11-30,CASH,0
+standalone,CHIPS,improvement_q75,2025-12-31,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2025-12-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-12-31,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2025-12-31,CASH,0
+standalone,CHIPS,improvement_q75,2026-01-31,LRCX,0.32362459546925565
+standalone,CHIPS,improvement_q75,2026-01-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-01-31,TSM,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-01-31,CASH,0
+standalone,CHIPS,improvement_q75,2026-02-28,LRCX,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-02-28,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-02-28,TSM,0.32362459546925565
+standalone,CHIPS,improvement_q75,2026-02-28,CASH,0
+standalone,CHIPS,improvement_q75,2026-03-31,LRCX,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-03-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-03-31,TSM,0.32362459546925565
+standalone,CHIPS,improvement_q75,2026-03-31,CASH,0
+standalone,CHIPS,improvement_q75,2026-04-30,LRCX,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-04-30,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-04-30,TSM,0.32362459546925565
+standalone,CHIPS,improvement_q75,2026-04-30,CASH,0
+standalone,CHIPS,improvement_q75,2026-05-31,LRCX,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-05-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-05-31,TSM,0.32362459546925565
+standalone,CHIPS,improvement_q75,2026-05-31,CASH,0
+standalone,CHIPS,improvement_q75,2026-06-30,LRCX,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-06-30,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-06-30,TSM,0.32362459546925565
+standalone,CHIPS,improvement_q75,2026-06-30,CASH,0
+standalone,CHIPS,improvement_q75,2026-07-31,LRCX,0.34318555008210183
+standalone,CHIPS,improvement_q75,2026-07-31,MU,0.3284072249589491
+standalone,CHIPS,improvement_q75,2026-07-31,TSM,0.3284072249589491
+standalone,CHIPS,improvement_q75,2026-07-31,CASH,0
+standalone,CHIPS,improvement_q75,2026-08-31,LRCX,0.3284072249589491
+standalone,CHIPS,improvement_q75,2026-08-31,MU,0.34318555008210183
+standalone,CHIPS,improvement_q75,2026-08-31,TSM,0.3284072249589491
+standalone,CHIPS,improvement_q75,2026-08-31,CASH,0
+standalone,CHIPS,improvement_q75,2026-09-30,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-09-30,TSM,0.32362459546925565
+standalone,CHIPS,improvement_q75,2026-09-30,TXN,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-09-30,CASH,0
+standalone,CHIPS,improvement_q75,2026-10-31,MU,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-10-31,TSM,0.32362459546925565
+standalone,CHIPS,improvement_q75,2026-10-31,TXN,0.33818770226537215
+standalone,CHIPS,improvement_q75,2026-10-31,CASH,0
+standalone,IRA,momentum_exit,2024-06-30,BE,0.2
+standalone,IRA,momentum_exit,2024-06-30,ENPH,0.2
+standalone,IRA,momentum_exit,2024-06-30,FSLR,0.2
+standalone,IRA,momentum_exit,2024-06-30,GEV,0.2
+standalone,IRA,momentum_exit,2024-06-30,NEE,0.2
+standalone,IRA,momentum_exit,2024-06-30,CASH,0
+standalone,IRA,momentum_exit,2024-07-31,BE,0.2
+standalone,IRA,momentum_exit,2024-07-31,ENPH,0.2
+standalone,IRA,momentum_exit,2024-07-31,FSLR,0.2
+standalone,IRA,momentum_exit,2024-07-31,GEV,0.2
+standalone,IRA,momentum_exit,2024-07-31,NEE,0.2
+standalone,IRA,momentum_exit,2024-07-31,CASH,0
+standalone,IRA,momentum_exit,2024-08-31,BE,0.2
+standalone,IRA,momentum_exit,2024-08-31,ENPH,0.2
+standalone,IRA,momentum_exit,2024-08-31,FSLR,0.2
+standalone,IRA,momentum_exit,2024-08-31,GEV,0.2
+standalone,IRA,momentum_exit,2024-08-31,NEE,0.2
+standalone,IRA,momentum_exit,2024-08-31,CASH,0
+standalone,IRA,momentum_exit,2024-09-30,FSLR,0.3333333333333333
+standalone,IRA,momentum_exit,2024-09-30,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2024-09-30,NEE,0.3333333333333333
+standalone,IRA,momentum_exit,2024-09-30,CASH,0
+standalone,IRA,momentum_exit,2024-10-31,FSLR,0.3333333333333333
+standalone,IRA,momentum_exit,2024-10-31,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2024-10-31,NEE,0.3333333333333333
+standalone,IRA,momentum_exit,2024-10-31,CASH,0
+standalone,IRA,momentum_exit,2024-11-30,FSLR,0.3333333333333333
+standalone,IRA,momentum_exit,2024-11-30,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2024-11-30,NEE,0.3333333333333333
+standalone,IRA,momentum_exit,2024-11-30,CASH,0
+standalone,IRA,momentum_exit,2024-12-31,FSLR,0.3333333333333333
+standalone,IRA,momentum_exit,2024-12-31,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2024-12-31,NEE,0.3333333333333333
+standalone,IRA,momentum_exit,2024-12-31,CASH,0
+standalone,IRA,momentum_exit,2025-01-31,FSLR,0.3333333333333333
+standalone,IRA,momentum_exit,2025-01-31,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2025-01-31,NEE,0.3333333333333333
+standalone,IRA,momentum_exit,2025-01-31,CASH,0
+standalone,IRA,momentum_exit,2025-02-28,FSLR,0.3333333333333333
+standalone,IRA,momentum_exit,2025-02-28,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2025-02-28,NEE,0.3333333333333333
+standalone,IRA,momentum_exit,2025-02-28,CASH,0
+standalone,IRA,momentum_exit,2025-03-31,FSLR,0.25
+standalone,IRA,momentum_exit,2025-03-31,GEV,0.25
+standalone,IRA,momentum_exit,2025-03-31,NEE,0.25
+standalone,IRA,momentum_exit,2025-03-31,PLUG,0.25
+standalone,IRA,momentum_exit,2025-03-31,CASH,0
+standalone,IRA,momentum_exit,2025-04-30,FSLR,0.25
+standalone,IRA,momentum_exit,2025-04-30,GEV,0.25
+standalone,IRA,momentum_exit,2025-04-30,NEE,0.25
+standalone,IRA,momentum_exit,2025-04-30,PLUG,0.25
+standalone,IRA,momentum_exit,2025-04-30,CASH,0
+standalone,IRA,momentum_exit,2025-05-31,FSLR,0.25
+standalone,IRA,momentum_exit,2025-05-31,GEV,0.25
+standalone,IRA,momentum_exit,2025-05-31,NEE,0.25
+standalone,IRA,momentum_exit,2025-05-31,PLUG,0.25
+standalone,IRA,momentum_exit,2025-05-31,CASH,0
+standalone,IRA,momentum_exit,2025-06-30,BE,0.25
+standalone,IRA,momentum_exit,2025-06-30,FSLR,0.25
+standalone,IRA,momentum_exit,2025-06-30,GEV,0.25
+standalone,IRA,momentum_exit,2025-06-30,NEE,0.25
+standalone,IRA,momentum_exit,2025-06-30,CASH,0
+standalone,IRA,momentum_exit,2025-07-31,BE,0.25
+standalone,IRA,momentum_exit,2025-07-31,FSLR,0.25
+standalone,IRA,momentum_exit,2025-07-31,GEV,0.25
+standalone,IRA,momentum_exit,2025-07-31,NEE,0.25
+standalone,IRA,momentum_exit,2025-07-31,CASH,0
+standalone,IRA,momentum_exit,2025-08-31,BE,0.25
+standalone,IRA,momentum_exit,2025-08-31,FSLR,0.25
+standalone,IRA,momentum_exit,2025-08-31,GEV,0.25
+standalone,IRA,momentum_exit,2025-08-31,NEE,0.25
+standalone,IRA,momentum_exit,2025-08-31,CASH,0
+standalone,IRA,momentum_exit,2025-09-30,BE,0.3333333333333333
+standalone,IRA,momentum_exit,2025-09-30,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2025-09-30,NEE,0.3333333333333333
+standalone,IRA,momentum_exit,2025-09-30,CASH,0
+standalone,IRA,momentum_exit,2025-10-31,BE,0.3333333333333333
+standalone,IRA,momentum_exit,2025-10-31,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2025-10-31,NEE,0.3333333333333333
+standalone,IRA,momentum_exit,2025-10-31,CASH,0
+standalone,IRA,momentum_exit,2025-11-30,BE,0.3333333333333333
+standalone,IRA,momentum_exit,2025-11-30,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2025-11-30,NEE,0.3333333333333333
+standalone,IRA,momentum_exit,2025-11-30,CASH,0
+standalone,IRA,momentum_exit,2025-12-31,BE,0.3333333333333333
+standalone,IRA,momentum_exit,2025-12-31,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2025-12-31,PLUG,0.3333333333333333
+standalone,IRA,momentum_exit,2025-12-31,CASH,0
+standalone,IRA,momentum_exit,2026-01-31,BE,0.3333333333333333
+standalone,IRA,momentum_exit,2026-01-31,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2026-01-31,PLUG,0.3333333333333333
+standalone,IRA,momentum_exit,2026-01-31,CASH,0
+standalone,IRA,momentum_exit,2026-02-28,BE,0.3333333333333333
+standalone,IRA,momentum_exit,2026-02-28,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2026-02-28,PLUG,0.3333333333333333
+standalone,IRA,momentum_exit,2026-02-28,CASH,0
+standalone,IRA,momentum_exit,2026-03-31,BE,0.25
+standalone,IRA,momentum_exit,2026-03-31,FSLR,0.25
+standalone,IRA,momentum_exit,2026-03-31,GEV,0.25
+standalone,IRA,momentum_exit,2026-03-31,PLUG,0.25
+standalone,IRA,momentum_exit,2026-03-31,CASH,0
+standalone,IRA,momentum_exit,2026-04-30,BE,0.25
+standalone,IRA,momentum_exit,2026-04-30,FSLR,0.25
+standalone,IRA,momentum_exit,2026-04-30,GEV,0.25
+standalone,IRA,momentum_exit,2026-04-30,PLUG,0.25
+standalone,IRA,momentum_exit,2026-04-30,CASH,0
+standalone,IRA,momentum_exit,2026-05-31,BE,0.25
+standalone,IRA,momentum_exit,2026-05-31,FSLR,0.25
+standalone,IRA,momentum_exit,2026-05-31,GEV,0.25
+standalone,IRA,momentum_exit,2026-05-31,PLUG,0.25
+standalone,IRA,momentum_exit,2026-05-31,CASH,0
+standalone,IRA,momentum_exit,2026-06-30,BE,0.3333333333333333
+standalone,IRA,momentum_exit,2026-06-30,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2026-06-30,PLUG,0.3333333333333333
+standalone,IRA,momentum_exit,2026-06-30,CASH,0
+standalone,IRA,momentum_exit,2026-07-31,BE,0.3333333333333333
+standalone,IRA,momentum_exit,2026-07-31,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2026-07-31,PLUG,0.3333333333333333
+standalone,IRA,momentum_exit,2026-07-31,CASH,0
+standalone,IRA,momentum_exit,2026-08-31,BE,0.3333333333333333
+standalone,IRA,momentum_exit,2026-08-31,GEV,0.3333333333333333
+standalone,IRA,momentum_exit,2026-08-31,PLUG,0.3333333333333333
+standalone,IRA,momentum_exit,2026-08-31,CASH,0
+standalone,IRA,momentum_exit,2026-09-30,BE,0.25
+standalone,IRA,momentum_exit,2026-09-30,GEV,0.25
+standalone,IRA,momentum_exit,2026-09-30,NEE,0.25
+standalone,IRA,momentum_exit,2026-09-30,PLUG,0.25
+standalone,IRA,momentum_exit,2026-09-30,CASH,0
+standalone,IRA,momentum_exit,2026-10-31,BE,0.25
+standalone,IRA,momentum_exit,2026-10-31,GEV,0.25
+standalone,IRA,momentum_exit,2026-10-31,NEE,0.25
+standalone,IRA,momentum_exit,2026-10-31,PLUG,0.25
+standalone,IRA,momentum_exit,2026-10-31,CASH,0
+standalone,MAT,momentum_q75,2023-06-30,PPTA,0.35
+standalone,MAT,momentum_q75,2023-06-30,CASH,0.65
+standalone,MAT,momentum_q75,2023-07-31,PPTA,0.35
+standalone,MAT,momentum_q75,2023-07-31,CASH,0.65
+standalone,MAT,momentum_q75,2023-08-31,PPTA,0.35
+standalone,MAT,momentum_q75,2023-08-31,CASH,0.65
+standalone,MAT,momentum_q75,2023-09-30,ENS,0.35
+standalone,MAT,momentum_q75,2023-09-30,PPTA,0.35
+standalone,MAT,momentum_q75,2023-09-30,CASH,0.30000000000000004
+standalone,MAT,momentum_q75,2023-10-31,ENS,0.35
+standalone,MAT,momentum_q75,2023-10-31,PPTA,0.35
+standalone,MAT,momentum_q75,2023-10-31,CASH,0.30000000000000004
+standalone,MAT,momentum_q75,2023-11-30,ENS,0.35
+standalone,MAT,momentum_q75,2023-11-30,PPTA,0.35
+standalone,MAT,momentum_q75,2023-11-30,CASH,0.30000000000000004
+standalone,MAT,momentum_q75,2023-12-31,ENS,0.3333333333333333
+standalone,MAT,momentum_q75,2023-12-31,IPX,0.3333333333333333
+standalone,MAT,momentum_q75,2023-12-31,PPTA,0.3333333333333333
+standalone,MAT,momentum_q75,2023-12-31,CASH,0
+standalone,MAT,momentum_q75,2024-01-31,ENS,0.3333333333333333
+standalone,MAT,momentum_q75,2024-01-31,IPX,0.3333333333333333
+standalone,MAT,momentum_q75,2024-01-31,PPTA,0.3333333333333333
+standalone,MAT,momentum_q75,2024-01-31,CASH,0
+standalone,MAT,momentum_q75,2024-02-29,ENS,0.3333333333333333
+standalone,MAT,momentum_q75,2024-02-29,IPX,0.3333333333333333
+standalone,MAT,momentum_q75,2024-02-29,PPTA,0.3333333333333333
+standalone,MAT,momentum_q75,2024-02-29,CASH,0
+standalone,MAT,momentum_q75,2024-03-31,ENS,0.25
+standalone,MAT,momentum_q75,2024-03-31,IPX,0.25
+standalone,MAT,momentum_q75,2024-03-31,LEU,0.25
+standalone,MAT,momentum_q75,2024-03-31,PPTA,0.25
+standalone,MAT,momentum_q75,2024-03-31,CASH,0
+standalone,MAT,momentum_q75,2024-04-30,ENS,0.25
+standalone,MAT,momentum_q75,2024-04-30,IPX,0.25
+standalone,MAT,momentum_q75,2024-04-30,LEU,0.25
+standalone,MAT,momentum_q75,2024-04-30,PPTA,0.25
+standalone,MAT,momentum_q75,2024-04-30,CASH,0
+standalone,MAT,momentum_q75,2024-05-31,ENS,0.25
+standalone,MAT,momentum_q75,2024-05-31,IPX,0.25
+standalone,MAT,momentum_q75,2024-05-31,LEU,0.25
+standalone,MAT,momentum_q75,2024-05-31,PPTA,0.25
+standalone,MAT,momentum_q75,2024-05-31,CASH,0
+standalone,MAT,momentum_q75,2024-06-30,CENX,0.2
+standalone,MAT,momentum_q75,2024-06-30,ENS,0.2
+standalone,MAT,momentum_q75,2024-06-30,IPX,0.2
+standalone,MAT,momentum_q75,2024-06-30,LEU,0.2
+standalone,MAT,momentum_q75,2024-06-30,PPTA,0.2
+standalone,MAT,momentum_q75,2024-06-30,CASH,0
+standalone,MAT,momentum_q75,2024-07-31,CENX,0.2
+standalone,MAT,momentum_q75,2024-07-31,ENS,0.2
+standalone,MAT,momentum_q75,2024-07-31,IPX,0.2
+standalone,MAT,momentum_q75,2024-07-31,LEU,0.2
+standalone,MAT,momentum_q75,2024-07-31,PPTA,0.2
+standalone,MAT,momentum_q75,2024-07-31,CASH,0
+standalone,MAT,momentum_q75,2024-08-31,CENX,0.2
+standalone,MAT,momentum_q75,2024-08-31,ENS,0.2
+standalone,MAT,momentum_q75,2024-08-31,IPX,0.2
+standalone,MAT,momentum_q75,2024-08-31,LEU,0.2
+standalone,MAT,momentum_q75,2024-08-31,PPTA,0.2
+standalone,MAT,momentum_q75,2024-08-31,CASH,0
+standalone,MAT,momentum_q75,2024-09-30,CENX,0.2
+standalone,MAT,momentum_q75,2024-09-30,ENS,0.2
+standalone,MAT,momentum_q75,2024-09-30,IPX,0.2
+standalone,MAT,momentum_q75,2024-09-30,LEU,0.2
+standalone,MAT,momentum_q75,2024-09-30,PPTA,0.2
+standalone,MAT,momentum_q75,2024-09-30,CASH,0
+standalone,MAT,momentum_q75,2024-10-31,CENX,0.2
+standalone,MAT,momentum_q75,2024-10-31,ENS,0.2
+standalone,MAT,momentum_q75,2024-10-31,IPX,0.2
+standalone,MAT,momentum_q75,2024-10-31,LEU,0.2
+standalone,MAT,momentum_q75,2024-10-31,PPTA,0.2
+standalone,MAT,momentum_q75,2024-10-31,CASH,0
+standalone,MAT,momentum_q75,2024-11-30,CENX,0.2
+standalone,MAT,momentum_q75,2024-11-30,ENS,0.2
+standalone,MAT,momentum_q75,2024-11-30,IPX,0.2
+standalone,MAT,momentum_q75,2024-11-30,LEU,0.2
+standalone,MAT,momentum_q75,2024-11-30,PPTA,0.2
+standalone,MAT,momentum_q75,2024-11-30,CASH,0
+standalone,MAT,momentum_q75,2024-12-31,CENX,0.2
+standalone,MAT,momentum_q75,2024-12-31,ENS,0.2
+standalone,MAT,momentum_q75,2024-12-31,IPX,0.2
+standalone,MAT,momentum_q75,2024-12-31,LEU,0.2
+standalone,MAT,momentum_q75,2024-12-31,PPTA,0.2
+standalone,MAT,momentum_q75,2024-12-31,CASH,0
+standalone,MAT,momentum_q75,2025-01-31,CENX,0.2
+standalone,MAT,momentum_q75,2025-01-31,ENS,0.2
+standalone,MAT,momentum_q75,2025-01-31,IPX,0.2
+standalone,MAT,momentum_q75,2025-01-31,LEU,0.2
+standalone,MAT,momentum_q75,2025-01-31,PPTA,0.2
+standalone,MAT,momentum_q75,2025-01-31,CASH,0
+standalone,MAT,momentum_q75,2025-02-28,CENX,0.2
+standalone,MAT,momentum_q75,2025-02-28,ENS,0.2
+standalone,MAT,momentum_q75,2025-02-28,IPX,0.2
+standalone,MAT,momentum_q75,2025-02-28,LEU,0.2
+standalone,MAT,momentum_q75,2025-02-28,PPTA,0.2
+standalone,MAT,momentum_q75,2025-02-28,CASH,0
+standalone,MAT,momentum_q75,2025-03-31,CENX,0.2
+standalone,MAT,momentum_q75,2025-03-31,ENS,0.2
+standalone,MAT,momentum_q75,2025-03-31,IPX,0.2
+standalone,MAT,momentum_q75,2025-03-31,LEU,0.2
+standalone,MAT,momentum_q75,2025-03-31,PPTA,0.2
+standalone,MAT,momentum_q75,2025-03-31,CASH,0
+standalone,MAT,momentum_q75,2025-04-30,CENX,0.2
+standalone,MAT,momentum_q75,2025-04-30,ENS,0.2
+standalone,MAT,momentum_q75,2025-04-30,IPX,0.2
+standalone,MAT,momentum_q75,2025-04-30,LEU,0.2
+standalone,MAT,momentum_q75,2025-04-30,PPTA,0.2
+standalone,MAT,momentum_q75,2025-04-30,CASH,0
+standalone,MAT,momentum_q75,2025-05-31,CENX,0.2
+standalone,MAT,momentum_q75,2025-05-31,ENS,0.2
+standalone,MAT,momentum_q75,2025-05-31,IPX,0.2
+standalone,MAT,momentum_q75,2025-05-31,LEU,0.2
+standalone,MAT,momentum_q75,2025-05-31,PPTA,0.2
+standalone,MAT,momentum_q75,2025-05-31,CASH,0
+standalone,MAT,momentum_q75,2025-06-30,CENX,0.14285714285714285
+standalone,MAT,momentum_q75,2025-06-30,ENS,0.14285714285714285
+standalone,MAT,momentum_q75,2025-06-30,GEV,0.14285714285714285
+standalone,MAT,momentum_q75,2025-06-30,IPX,0.14285714285714285
+standalone,MAT,momentum_q75,2025-06-30,LEU,0.14285714285714285
+standalone,MAT,momentum_q75,2025-06-30,MP,0.14285714285714285
+standalone,MAT,momentum_q75,2025-06-30,PPTA,0.14285714285714285
+standalone,MAT,momentum_q75,2025-06-30,CASH,0
+standalone,MAT,momentum_q75,2025-07-31,CENX,0.14285714285714285
+standalone,MAT,momentum_q75,2025-07-31,ENS,0.14285714285714285
+standalone,MAT,momentum_q75,2025-07-31,GEV,0.14285714285714285
+standalone,MAT,momentum_q75,2025-07-31,IPX,0.14285714285714285
+standalone,MAT,momentum_q75,2025-07-31,LEU,0.14285714285714285
+standalone,MAT,momentum_q75,2025-07-31,MP,0.14285714285714285
+standalone,MAT,momentum_q75,2025-07-31,PPTA,0.14285714285714285
+standalone,MAT,momentum_q75,2025-07-31,CASH,0
+standalone,MAT,momentum_q75,2025-08-31,CENX,0.14285714285714285
+standalone,MAT,momentum_q75,2025-08-31,ENS,0.14285714285714285
+standalone,MAT,momentum_q75,2025-08-31,GEV,0.14285714285714285
+standalone,MAT,momentum_q75,2025-08-31,IPX,0.14285714285714285
+standalone,MAT,momentum_q75,2025-08-31,LEU,0.14285714285714285
+standalone,MAT,momentum_q75,2025-08-31,MP,0.14285714285714285
+standalone,MAT,momentum_q75,2025-08-31,PPTA,0.14285714285714285
+standalone,MAT,momentum_q75,2025-08-31,CASH,0
+standalone,MAT,momentum_q75,2025-09-30,CENX,0.1111111111111111
+standalone,MAT,momentum_q75,2025-09-30,ENS,0.1111111111111111
+standalone,MAT,momentum_q75,2025-09-30,GEV,0.1111111111111111
+standalone,MAT,momentum_q75,2025-09-30,IPX,0.1111111111111111
+standalone,MAT,momentum_q75,2025-09-30,LEU,0.1111111111111111
+standalone,MAT,momentum_q75,2025-09-30,MP,0.1111111111111111
+standalone,MAT,momentum_q75,2025-09-30,PPTA,0.1111111111111111
+standalone,MAT,momentum_q75,2025-09-30,SLDP,0.1111111111111111
+standalone,MAT,momentum_q75,2025-09-30,UAMY,0.1111111111111111
+standalone,MAT,momentum_q75,2025-09-30,CASH,0
+standalone,MAT,momentum_q75,2025-10-31,CENX,0.1111111111111111
+standalone,MAT,momentum_q75,2025-10-31,ENS,0.1111111111111111
+standalone,MAT,momentum_q75,2025-10-31,GEV,0.1111111111111111
+standalone,MAT,momentum_q75,2025-10-31,IPX,0.1111111111111111
+standalone,MAT,momentum_q75,2025-10-31,LEU,0.1111111111111111
+standalone,MAT,momentum_q75,2025-10-31,MP,0.1111111111111111
+standalone,MAT,momentum_q75,2025-10-31,PPTA,0.1111111111111111
+standalone,MAT,momentum_q75,2025-10-31,SLDP,0.1111111111111111
+standalone,MAT,momentum_q75,2025-10-31,UAMY,0.1111111111111111
+standalone,MAT,momentum_q75,2025-10-31,CASH,0
+standalone,MAT,momentum_q75,2025-11-30,CENX,0.1111111111111111
+standalone,MAT,momentum_q75,2025-11-30,ENS,0.1111111111111111
+standalone,MAT,momentum_q75,2025-11-30,GEV,0.1111111111111111
+standalone,MAT,momentum_q75,2025-11-30,IPX,0.1111111111111111
+standalone,MAT,momentum_q75,2025-11-30,LEU,0.1111111111111111
+standalone,MAT,momentum_q75,2025-11-30,MP,0.1111111111111111
+standalone,MAT,momentum_q75,2025-11-30,PPTA,0.1111111111111111
+standalone,MAT,momentum_q75,2025-11-30,SLDP,0.1111111111111111
+standalone,MAT,momentum_q75,2025-11-30,UAMY,0.1111111111111111
+standalone,MAT,momentum_q75,2025-11-30,CASH,0
+standalone,MAT,momentum_q75,2025-12-31,ABAT,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,CENX,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,ENS,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,GEV,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,IPX,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,LEU,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,MP,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,NB,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,PPTA,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,SLDP,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,UAMY,0.09090909090909091
+standalone,MAT,momentum_q75,2025-12-31,CASH,0
+standalone,MAT,momentum_q75,2026-01-31,ABAT,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,CENX,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,ENS,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,GEV,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,IPX,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,LEU,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,MP,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,NB,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,PPTA,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,SLDP,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,UAMY,0.09090909090909091
+standalone,MAT,momentum_q75,2026-01-31,CASH,0
+standalone,MAT,momentum_q75,2026-02-28,ABAT,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,CENX,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,ENS,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,GEV,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,IPX,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,LEU,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,MP,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,NB,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,PPTA,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,SLDP,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,UAMY,0.09090909090909091
+standalone,MAT,momentum_q75,2026-02-28,CASH,0
+standalone,MAT,momentum_q75,2026-03-31,ABAT,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,CENX,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,ENS,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,FLNC,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,GEV,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,IPX,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,LEU,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,MP,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,NB,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,PPTA,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,SLDP,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,UAMY,0.08333333333333333
+standalone,MAT,momentum_q75,2026-03-31,CASH,0
+standalone,MAT,momentum_q75,2026-04-30,ABAT,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,CENX,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,ENS,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,FLNC,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,GEV,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,IPX,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,LEU,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,MP,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,NB,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,PPTA,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,SLDP,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,UAMY,0.08333333333333333
+standalone,MAT,momentum_q75,2026-04-30,CASH,0
+standalone,MAT,momentum_q75,2026-05-31,ABAT,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,CENX,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,ENS,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,FLNC,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,GEV,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,IPX,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,LEU,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,MP,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,NB,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,PPTA,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,SLDP,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,UAMY,0.08333333333333333
+standalone,MAT,momentum_q75,2026-05-31,CASH,0
+standalone,MAT,momentum_q75,2026-06-30,ABAT,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,ALB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,CENX,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,ENS,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,FLNC,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,GEV,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,LEU,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,MP,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,NB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,PPTA,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,SLDP,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,UAMY,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,USAR,0.07692307692307693
+standalone,MAT,momentum_q75,2026-06-30,CASH,0
+standalone,MAT,momentum_q75,2026-07-31,ABAT,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,ALB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,CENX,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,ENS,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,FLNC,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,GEV,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,LEU,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,MP,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,NB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,PPTA,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,SLDP,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,UAMY,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,USAR,0.07692307692307693
+standalone,MAT,momentum_q75,2026-07-31,CASH,0
+standalone,MAT,momentum_q75,2026-08-31,ABAT,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,ALB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,CENX,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,ENS,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,FLNC,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,GEV,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,LEU,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,MP,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,NB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,PPTA,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,SLDP,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,UAMY,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,USAR,0.07692307692307693
+standalone,MAT,momentum_q75,2026-08-31,CASH,0
+standalone,MAT,momentum_q75,2026-09-30,AA,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,ABAT,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,ALB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,CENX,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,ENS,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,FLNC,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,GEV,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,LEU,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,NB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,PPTA,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,TMQ,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,UAMY,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,USAR,0.07692307692307693
+standalone,MAT,momentum_q75,2026-09-30,CASH,0
+standalone,MAT,momentum_q75,2026-10-31,AA,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,ABAT,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,ALB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,CENX,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,ENS,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,FLNC,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,GEV,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,LEU,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,NB,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,PPTA,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,TMQ,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,UAMY,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,USAR,0.07692307692307693
+standalone,MAT,momentum_q75,2026-10-31,CASH,0
+standalone,EU,improvement_q50,2022-12-31,ENEL.MI,0.35
+standalone,EU,improvement_q50,2022-12-31,STMPA.PA,0.35
+standalone,EU,improvement_q50,2022-12-31,CASH,0.30000000000000004
+standalone,EU,improvement_q50,2023-01-31,ENEL.MI,0.35
+standalone,EU,improvement_q50,2023-01-31,STMPA.PA,0.35
+standalone,EU,improvement_q50,2023-01-31,CASH,0.30000000000000004
+standalone,EU,improvement_q50,2023-02-28,ENEL.MI,0.35
+standalone,EU,improvement_q50,2023-02-28,STMPA.PA,0.35
+standalone,EU,improvement_q50,2023-02-28,CASH,0.30000000000000004
+standalone,EU,improvement_q50,2023-03-31,ENEL.MI,0.3284072249589491
+standalone,EU,improvement_q50,2023-03-31,ORSTED.CO,0.3284072249589491
+standalone,EU,improvement_q50,2023-03-31,STMPA.PA,0.34318555008210183
+standalone,EU,improvement_q50,2023-03-31,CASH,0
+standalone,EU,improvement_q50,2023-04-30,ENEL.MI,0.3284072249589491
+standalone,EU,improvement_q50,2023-04-30,ORSTED.CO,0.3284072249589491
+standalone,EU,improvement_q50,2023-04-30,STMPA.PA,0.34318555008210183
+standalone,EU,improvement_q50,2023-04-30,CASH,0
+standalone,EU,improvement_q50,2023-05-31,ENEL.MI,0.3284072249589491
+standalone,EU,improvement_q50,2023-05-31,ORSTED.CO,0.3284072249589491
+standalone,EU,improvement_q50,2023-05-31,STMPA.PA,0.34318555008210183
+standalone,EU,improvement_q50,2023-05-31,CASH,0
+standalone,EU,improvement_q50,2023-06-30,ASML,0.17637540453074435
+standalone,EU,improvement_q50,2023-06-30,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50,2023-06-30,IFX.DE,0.16181229773462785
+standalone,EU,improvement_q50,2023-06-30,NXPI,0.16181229773462785
+standalone,EU,improvement_q50,2023-06-30,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50,2023-06-30,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50,2023-06-30,CASH,0
+standalone,EU,improvement_q50,2023-07-31,ASML,0.17637540453074435
+standalone,EU,improvement_q50,2023-07-31,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50,2023-07-31,IFX.DE,0.16181229773462785
+standalone,EU,improvement_q50,2023-07-31,NXPI,0.16181229773462785
+standalone,EU,improvement_q50,2023-07-31,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50,2023-07-31,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50,2023-07-31,CASH,0
+standalone,EU,improvement_q50,2023-08-31,ASML,0.16181229773462785
+standalone,EU,improvement_q50,2023-08-31,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50,2023-08-31,IFX.DE,0.17637540453074435
+standalone,EU,improvement_q50,2023-08-31,NXPI,0.16181229773462785
+standalone,EU,improvement_q50,2023-08-31,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50,2023-08-31,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50,2023-08-31,CASH,0
+standalone,EU,improvement_q50,2023-09-30,ASML,0.16181229773462785
+standalone,EU,improvement_q50,2023-09-30,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50,2023-09-30,IFX.DE,0.17637540453074435
+standalone,EU,improvement_q50,2023-09-30,NXPI,0.16181229773462785
+standalone,EU,improvement_q50,2023-09-30,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50,2023-09-30,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50,2023-09-30,CASH,0
+standalone,EU,improvement_q50,2023-10-31,ASML,0.16181229773462785
+standalone,EU,improvement_q50,2023-10-31,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50,2023-10-31,IFX.DE,0.17637540453074435
+standalone,EU,improvement_q50,2023-10-31,NXPI,0.16181229773462785
+standalone,EU,improvement_q50,2023-10-31,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50,2023-10-31,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50,2023-10-31,CASH,0
+standalone,EU,improvement_q50,2023-11-30,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2023-11-30,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50,2023-11-30,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2023-11-30,NXPI,0.17384370015948963
+standalone,EU,improvement_q50,2023-11-30,ORSTED.CO,0.1594896331738437
+standalone,EU,improvement_q50,2023-11-30,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50,2023-11-30,CASH,0
+standalone,EU,improvement_q50,2023-12-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2023-12-31,ENEL.MI,0.17384370015948963
+standalone,EU,improvement_q50,2023-12-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2023-12-31,NXPI,0.1594896331738437
+standalone,EU,improvement_q50,2023-12-31,ORSTED.CO,0.1594896331738437
+standalone,EU,improvement_q50,2023-12-31,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50,2023-12-31,CASH,0
+standalone,EU,improvement_q50,2024-01-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2024-01-31,ENEL.MI,0.17384370015948963
+standalone,EU,improvement_q50,2024-01-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2024-01-31,NXPI,0.1594896331738437
+standalone,EU,improvement_q50,2024-01-31,ORSTED.CO,0.1594896331738437
+standalone,EU,improvement_q50,2024-01-31,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50,2024-01-31,CASH,0
+standalone,EU,improvement_q50,2024-02-29,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2024-02-29,ENEL.MI,0.17384370015948963
+standalone,EU,improvement_q50,2024-02-29,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2024-02-29,NXPI,0.1594896331738437
+standalone,EU,improvement_q50,2024-02-29,ORSTED.CO,0.1594896331738437
+standalone,EU,improvement_q50,2024-02-29,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50,2024-02-29,CASH,0
+standalone,EU,improvement_q50,2024-03-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2024-03-31,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50,2024-03-31,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50,2024-03-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2024-03-31,NXPI,0.1594896331738437
+standalone,EU,improvement_q50,2024-03-31,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50,2024-03-31,CASH,0
+standalone,EU,improvement_q50,2024-04-30,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2024-04-30,ENEL.MI,0.17384370015948963
+standalone,EU,improvement_q50,2024-04-30,ENR.DE,0.1594896331738437
+standalone,EU,improvement_q50,2024-04-30,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2024-04-30,NXPI,0.1594896331738437
+standalone,EU,improvement_q50,2024-04-30,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50,2024-04-30,CASH,0
+standalone,EU,improvement_q50,2024-05-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2024-05-31,ENEL.MI,0.17384370015948963
+standalone,EU,improvement_q50,2024-05-31,ENR.DE,0.1594896331738437
+standalone,EU,improvement_q50,2024-05-31,IFX.DE,0.1594896331738437
+standalone,EU,improvement_q50,2024-05-31,NXPI,0.17384370015948963
+standalone,EU,improvement_q50,2024-05-31,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50,2024-05-31,CASH,0
+standalone,EU,improvement_q50,2024-06-30,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2024-06-30,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2024-06-30,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2024-06-30,NXPI,0.19138755980861244
+standalone,EU,improvement_q50,2024-06-30,STMPA.PA,0.2057416267942584
+standalone,EU,improvement_q50,2024-06-30,CASH,0
+standalone,EU,improvement_q50,2024-07-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2024-07-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2024-07-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2024-07-31,NXPI,0.19138755980861244
+standalone,EU,improvement_q50,2024-07-31,STMPA.PA,0.2057416267942584
+standalone,EU,improvement_q50,2024-07-31,CASH,0
+standalone,EU,improvement_q50,2024-08-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2024-08-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2024-08-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2024-08-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50,2024-08-31,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50,2024-08-31,CASH,0
+standalone,EU,improvement_q50,2024-09-30,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2024-09-30,ENR.DE,0.19138755980861244
+standalone,EU,improvement_q50,2024-09-30,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2024-09-30,NXPI,0.2057416267942584
+standalone,EU,improvement_q50,2024-09-30,STMPA.PA,0.2057416267942584
+standalone,EU,improvement_q50,2024-09-30,CASH,0
+standalone,EU,improvement_q50,2024-10-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2024-10-31,ENR.DE,0.19138755980861244
+standalone,EU,improvement_q50,2024-10-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2024-10-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50,2024-10-31,STMPA.PA,0.2057416267942584
+standalone,EU,improvement_q50,2024-10-31,CASH,0
+standalone,EU,improvement_q50,2024-11-30,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2024-11-30,ENR.DE,0.19138755980861244
+standalone,EU,improvement_q50,2024-11-30,IFX.DE,0.2057416267942584
+standalone,EU,improvement_q50,2024-11-30,NXPI,0.2057416267942584
+standalone,EU,improvement_q50,2024-11-30,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50,2024-11-30,CASH,0
+standalone,EU,improvement_q50,2024-12-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2024-12-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2024-12-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2024-12-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50,2024-12-31,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50,2024-12-31,CASH,0
+standalone,EU,improvement_q50,2025-01-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2025-01-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2025-01-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2025-01-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50,2025-01-31,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50,2025-01-31,CASH,0
+standalone,EU,improvement_q50,2025-02-28,ENEL.MI,0.20873786407766992
+standalone,EU,improvement_q50,2025-02-28,ENR.DE,0.1941747572815534
+standalone,EU,improvement_q50,2025-02-28,IFX.DE,0.1941747572815534
+standalone,EU,improvement_q50,2025-02-28,NXPI,0.20873786407766992
+standalone,EU,improvement_q50,2025-02-28,STMPA.PA,0.1941747572815534
+standalone,EU,improvement_q50,2025-02-28,CASH,0
+standalone,EU,improvement_q50,2025-03-31,ASML,0.2057416267942584
+standalone,EU,improvement_q50,2025-03-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2025-03-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2025-03-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2025-03-31,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50,2025-03-31,CASH,0
+standalone,EU,improvement_q50,2025-04-30,ASML,0.2057416267942584
+standalone,EU,improvement_q50,2025-04-30,ENEL.MI,0.19138755980861244
+standalone,EU,improvement_q50,2025-04-30,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2025-04-30,IFX.DE,0.2057416267942584
+standalone,EU,improvement_q50,2025-04-30,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50,2025-04-30,CASH,0
+standalone,EU,improvement_q50,2025-05-31,ASML,0.2057416267942584
+standalone,EU,improvement_q50,2025-05-31,ENEL.MI,0.19138755980861244
+standalone,EU,improvement_q50,2025-05-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2025-05-31,IFX.DE,0.2057416267942584
+standalone,EU,improvement_q50,2025-05-31,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50,2025-05-31,CASH,0
+standalone,EU,improvement_q50,2025-06-30,AIR.PA,0.1594896331738437
+standalone,EU,improvement_q50,2025-06-30,ASML,0.17384370015948963
+standalone,EU,improvement_q50,2025-06-30,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50,2025-06-30,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50,2025-06-30,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2025-06-30,STMPA.PA,0.1594896331738437
+standalone,EU,improvement_q50,2025-06-30,CASH,0
+standalone,EU,improvement_q50,2025-07-31,AIR.PA,0.1594896331738437
+standalone,EU,improvement_q50,2025-07-31,ASML,0.17384370015948963
+standalone,EU,improvement_q50,2025-07-31,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50,2025-07-31,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50,2025-07-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2025-07-31,STMPA.PA,0.1594896331738437
+standalone,EU,improvement_q50,2025-07-31,CASH,0
+standalone,EU,improvement_q50,2025-08-31,AIR.PA,0.1594896331738437
+standalone,EU,improvement_q50,2025-08-31,ASML,0.17384370015948963
+standalone,EU,improvement_q50,2025-08-31,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50,2025-08-31,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50,2025-08-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2025-08-31,STMPA.PA,0.1594896331738437
+standalone,EU,improvement_q50,2025-08-31,CASH,0
+standalone,EU,improvement_q50,2025-09-30,ASML,0.2535885167464115
+standalone,EU,improvement_q50,2025-09-30,ENEL.MI,0.2535885167464115
+standalone,EU,improvement_q50,2025-09-30,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50,2025-09-30,IFX.DE,0.23923444976076552
+standalone,EU,improvement_q50,2025-09-30,CASH,0
+standalone,EU,improvement_q50,2025-10-31,ASML,0.2535885167464115
+standalone,EU,improvement_q50,2025-10-31,ENEL.MI,0.2535885167464115
+standalone,EU,improvement_q50,2025-10-31,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50,2025-10-31,IFX.DE,0.23923444976076552
+standalone,EU,improvement_q50,2025-10-31,CASH,0
+standalone,EU,improvement_q50,2025-11-30,ASML,0.2535885167464115
+standalone,EU,improvement_q50,2025-11-30,ENEL.MI,0.2535885167464115
+standalone,EU,improvement_q50,2025-11-30,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50,2025-11-30,IFX.DE,0.23923444976076552
+standalone,EU,improvement_q50,2025-11-30,CASH,0
+standalone,EU,improvement_q50,2025-12-31,ASML,0.2535885167464115
+standalone,EU,improvement_q50,2025-12-31,ENEL.MI,0.23923444976076552
+standalone,EU,improvement_q50,2025-12-31,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50,2025-12-31,IFX.DE,0.2535885167464115
+standalone,EU,improvement_q50,2025-12-31,CASH,0
+standalone,EU,improvement_q50,2026-01-31,ASML,0.2535885167464115
+standalone,EU,improvement_q50,2026-01-31,ENEL.MI,0.23923444976076552
+standalone,EU,improvement_q50,2026-01-31,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50,2026-01-31,IFX.DE,0.2535885167464115
+standalone,EU,improvement_q50,2026-01-31,CASH,0
+standalone,EU,improvement_q50,2026-02-28,ASML,0.2535885167464115
+standalone,EU,improvement_q50,2026-02-28,ENEL.MI,0.23923444976076552
+standalone,EU,improvement_q50,2026-02-28,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50,2026-02-28,IFX.DE,0.2535885167464115
+standalone,EU,improvement_q50,2026-02-28,CASH,0
+standalone,EU,improvement_q50,2026-03-31,ASML,0.2057416267942584
+standalone,EU,improvement_q50,2026-03-31,ENEL.MI,0.19138755980861244
+standalone,EU,improvement_q50,2026-03-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2026-03-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2026-03-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50,2026-03-31,CASH,0
+standalone,EU,improvement_q50,2026-04-30,ASML,0.2057416267942584
+standalone,EU,improvement_q50,2026-04-30,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2026-04-30,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2026-04-30,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2026-04-30,NXPI,0.19138755980861244
+standalone,EU,improvement_q50,2026-04-30,CASH,0
+standalone,EU,improvement_q50,2026-05-31,ASML,0.19138755980861244
+standalone,EU,improvement_q50,2026-05-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50,2026-05-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50,2026-05-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50,2026-05-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50,2026-05-31,CASH,0
+standalone,EU,improvement_q50,2026-06-30,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2026-06-30,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50,2026-06-30,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50,2026-06-30,IFX.DE,0.1594896331738437
+standalone,EU,improvement_q50,2026-06-30,NXPI,0.17384370015948963
+standalone,EU,improvement_q50,2026-06-30,ORSTED.CO,0.17384370015948963
+standalone,EU,improvement_q50,2026-06-30,CASH,0
+standalone,EU,improvement_q50,2026-07-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2026-07-31,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50,2026-07-31,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50,2026-07-31,IFX.DE,0.1594896331738437
+standalone,EU,improvement_q50,2026-07-31,NXPI,0.17384370015948963
+standalone,EU,improvement_q50,2026-07-31,ORSTED.CO,0.17384370015948963
+standalone,EU,improvement_q50,2026-07-31,CASH,0
+standalone,EU,improvement_q50,2026-08-31,ASML,0.16181229773462785
+standalone,EU,improvement_q50,2026-08-31,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50,2026-08-31,ENR.DE,0.17637540453074435
+standalone,EU,improvement_q50,2026-08-31,IFX.DE,0.16181229773462785
+standalone,EU,improvement_q50,2026-08-31,NXPI,0.16181229773462785
+standalone,EU,improvement_q50,2026-08-31,ORSTED.CO,0.17637540453074435
+standalone,EU,improvement_q50,2026-08-31,CASH,0
+standalone,EU,improvement_q50,2026-09-30,AIR.PA,0.17384370015948963
+standalone,EU,improvement_q50,2026-09-30,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2026-09-30,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50,2026-09-30,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50,2026-09-30,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2026-09-30,NXPI,0.1594896331738437
+standalone,EU,improvement_q50,2026-09-30,CASH,0
+standalone,EU,improvement_q50,2026-10-31,AIR.PA,0.17384370015948963
+standalone,EU,improvement_q50,2026-10-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50,2026-10-31,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50,2026-10-31,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50,2026-10-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50,2026-10-31,NXPI,0.1594896331738437
+standalone,EU,improvement_q50,2026-10-31,CASH,0
+standalone,EU,improvement_q50_capacity,2022-12-31,ENEL.MI,0.35
+standalone,EU,improvement_q50_capacity,2022-12-31,STMPA.PA,0.35
+standalone,EU,improvement_q50_capacity,2022-12-31,CASH,0.30000000000000004
+standalone,EU,improvement_q50_capacity,2023-01-31,ENEL.MI,0.35
+standalone,EU,improvement_q50_capacity,2023-01-31,STMPA.PA,0.35
+standalone,EU,improvement_q50_capacity,2023-01-31,CASH,0.30000000000000004
+standalone,EU,improvement_q50_capacity,2023-02-28,ENEL.MI,0.35
+standalone,EU,improvement_q50_capacity,2023-02-28,STMPA.PA,0.35
+standalone,EU,improvement_q50_capacity,2023-02-28,CASH,0.30000000000000004
+standalone,EU,improvement_q50_capacity,2023-03-31,ENEL.MI,0.3284072249589491
+standalone,EU,improvement_q50_capacity,2023-03-31,ORSTED.CO,0.3284072249589491
+standalone,EU,improvement_q50_capacity,2023-03-31,STMPA.PA,0.34318555008210183
+standalone,EU,improvement_q50_capacity,2023-03-31,CASH,0
+standalone,EU,improvement_q50_capacity,2023-04-30,ENEL.MI,0.3284072249589491
+standalone,EU,improvement_q50_capacity,2023-04-30,ORSTED.CO,0.3284072249589491
+standalone,EU,improvement_q50_capacity,2023-04-30,STMPA.PA,0.34318555008210183
+standalone,EU,improvement_q50_capacity,2023-04-30,CASH,0
+standalone,EU,improvement_q50_capacity,2023-05-31,ENEL.MI,0.3284072249589491
+standalone,EU,improvement_q50_capacity,2023-05-31,ORSTED.CO,0.3284072249589491
+standalone,EU,improvement_q50_capacity,2023-05-31,STMPA.PA,0.34318555008210183
+standalone,EU,improvement_q50_capacity,2023-05-31,CASH,0
+standalone,EU,improvement_q50_capacity,2023-06-30,ASML,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-06-30,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-06-30,IFX.DE,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-06-30,NXPI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-06-30,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-06-30,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-06-30,CASH,0
+standalone,EU,improvement_q50_capacity,2023-07-31,ASML,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-07-31,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-07-31,IFX.DE,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-07-31,NXPI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-07-31,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-07-31,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-07-31,CASH,0
+standalone,EU,improvement_q50_capacity,2023-08-31,ASML,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-08-31,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-08-31,IFX.DE,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-08-31,NXPI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-08-31,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-08-31,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-08-31,CASH,0
+standalone,EU,improvement_q50_capacity,2023-09-30,ASML,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-09-30,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-09-30,IFX.DE,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-09-30,NXPI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-09-30,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-09-30,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-09-30,CASH,0
+standalone,EU,improvement_q50_capacity,2023-10-31,ASML,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-10-31,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-10-31,IFX.DE,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-10-31,NXPI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-10-31,ORSTED.CO,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2023-10-31,STMPA.PA,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2023-10-31,CASH,0
+standalone,EU,improvement_q50_capacity,2023-11-30,ASML,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2023-11-30,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2023-11-30,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2023-11-30,NXPI,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2023-11-30,ORSTED.CO,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2023-11-30,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2023-11-30,CASH,0
+standalone,EU,improvement_q50_capacity,2023-12-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2023-12-31,ENEL.MI,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2023-12-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2023-12-31,NXPI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2023-12-31,ORSTED.CO,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2023-12-31,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2023-12-31,CASH,0
+standalone,EU,improvement_q50_capacity,2024-01-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2024-01-31,ENEL.MI,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2024-01-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2024-01-31,NXPI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2024-01-31,ORSTED.CO,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2024-01-31,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2024-01-31,CASH,0
+standalone,EU,improvement_q50_capacity,2024-02-29,ASML,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2024-02-29,ENEL.MI,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2024-02-29,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2024-02-29,NXPI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2024-02-29,ORSTED.CO,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2024-02-29,STMPA.PA,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2024-02-29,CASH,0
+standalone,EU,improvement_q50_capacity,2024-03-31,ASML,0.15284677111196024
+standalone,EU,improvement_q50_capacity,2024-03-31,ENEL.MI,0.15284677111196024
+standalone,EU,improvement_q50_capacity,2024-03-31,ENR.DE,0.20825372564004585
+standalone,EU,improvement_q50_capacity,2024-03-31,IFX.DE,0.16660298051203667
+standalone,EU,improvement_q50_capacity,2024-03-31,NXPI,0.15284677111196024
+standalone,EU,improvement_q50_capacity,2024-03-31,STMPA.PA,0.16660298051203667
+standalone,EU,improvement_q50_capacity,2024-03-31,CASH,1.1102230246251565e-16
+standalone,EU,improvement_q50_capacity,2024-04-30,ASML,0.15337423312883436
+standalone,EU,improvement_q50_capacity,2024-04-30,ENEL.MI,0.16717791411042945
+standalone,EU,improvement_q50_capacity,2024-04-30,ENR.DE,0.19171779141104295
+standalone,EU,improvement_q50_capacity,2024-04-30,IFX.DE,0.16717791411042945
+standalone,EU,improvement_q50_capacity,2024-04-30,NXPI,0.15337423312883436
+standalone,EU,improvement_q50_capacity,2024-04-30,STMPA.PA,0.16717791411042945
+standalone,EU,improvement_q50_capacity,2024-04-30,CASH,0
+standalone,EU,improvement_q50_capacity,2024-05-31,ASML,0.15337423312883436
+standalone,EU,improvement_q50_capacity,2024-05-31,ENEL.MI,0.16717791411042945
+standalone,EU,improvement_q50_capacity,2024-05-31,ENR.DE,0.19171779141104295
+standalone,EU,improvement_q50_capacity,2024-05-31,IFX.DE,0.15337423312883436
+standalone,EU,improvement_q50_capacity,2024-05-31,NXPI,0.16717791411042945
+standalone,EU,improvement_q50_capacity,2024-05-31,STMPA.PA,0.16717791411042945
+standalone,EU,improvement_q50_capacity,2024-05-31,CASH,0
+standalone,EU,improvement_q50_capacity,2024-06-30,ENEL.MI,0.1956769055745165
+standalone,EU,improvement_q50_capacity,2024-06-30,ENR.DE,0.2445961319681456
+standalone,EU,improvement_q50_capacity,2024-06-30,IFX.DE,0.1820250284414107
+standalone,EU,improvement_q50_capacity,2024-06-30,NXPI,0.1820250284414107
+standalone,EU,improvement_q50_capacity,2024-06-30,STMPA.PA,0.1956769055745165
+standalone,EU,improvement_q50_capacity,2024-06-30,CASH,0
+standalone,EU,improvement_q50_capacity,2024-07-31,ENEL.MI,0.1956769055745165
+standalone,EU,improvement_q50_capacity,2024-07-31,ENR.DE,0.2445961319681456
+standalone,EU,improvement_q50_capacity,2024-07-31,IFX.DE,0.1820250284414107
+standalone,EU,improvement_q50_capacity,2024-07-31,NXPI,0.1820250284414107
+standalone,EU,improvement_q50_capacity,2024-07-31,STMPA.PA,0.1956769055745165
+standalone,EU,improvement_q50_capacity,2024-07-31,CASH,0
+standalone,EU,improvement_q50_capacity,2024-08-31,ENEL.MI,0.1956769055745165
+standalone,EU,improvement_q50_capacity,2024-08-31,ENR.DE,0.2445961319681456
+standalone,EU,improvement_q50_capacity,2024-08-31,IFX.DE,0.1820250284414107
+standalone,EU,improvement_q50_capacity,2024-08-31,NXPI,0.1956769055745165
+standalone,EU,improvement_q50_capacity,2024-08-31,STMPA.PA,0.1820250284414107
+standalone,EU,improvement_q50_capacity,2024-08-31,CASH,0
+standalone,EU,improvement_q50_capacity,2024-09-30,ENEL.MI,0.1963470319634703
+standalone,EU,improvement_q50_capacity,2024-09-30,ENR.DE,0.22831050228310498
+standalone,EU,improvement_q50_capacity,2024-09-30,IFX.DE,0.18264840182648398
+standalone,EU,improvement_q50_capacity,2024-09-30,NXPI,0.1963470319634703
+standalone,EU,improvement_q50_capacity,2024-09-30,STMPA.PA,0.1963470319634703
+standalone,EU,improvement_q50_capacity,2024-09-30,CASH,1.1102230246251565e-16
+standalone,EU,improvement_q50_capacity,2024-10-31,ENEL.MI,0.1963470319634703
+standalone,EU,improvement_q50_capacity,2024-10-31,ENR.DE,0.22831050228310498
+standalone,EU,improvement_q50_capacity,2024-10-31,IFX.DE,0.18264840182648398
+standalone,EU,improvement_q50_capacity,2024-10-31,NXPI,0.1963470319634703
+standalone,EU,improvement_q50_capacity,2024-10-31,STMPA.PA,0.1963470319634703
+standalone,EU,improvement_q50_capacity,2024-10-31,CASH,1.1102230246251565e-16
+standalone,EU,improvement_q50_capacity,2024-11-30,ENEL.MI,0.1963470319634703
+standalone,EU,improvement_q50_capacity,2024-11-30,ENR.DE,0.22831050228310498
+standalone,EU,improvement_q50_capacity,2024-11-30,IFX.DE,0.1963470319634703
+standalone,EU,improvement_q50_capacity,2024-11-30,NXPI,0.1963470319634703
+standalone,EU,improvement_q50_capacity,2024-11-30,STMPA.PA,0.18264840182648398
+standalone,EU,improvement_q50_capacity,2024-11-30,CASH,1.1102230246251565e-16
+standalone,EU,improvement_q50_capacity,2024-12-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2024-12-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2024-12-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2024-12-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2024-12-31,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2024-12-31,CASH,0
+standalone,EU,improvement_q50_capacity,2025-01-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-01-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-01-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2025-01-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-01-31,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2025-01-31,CASH,0
+standalone,EU,improvement_q50_capacity,2025-02-28,ENEL.MI,0.20873786407766992
+standalone,EU,improvement_q50_capacity,2025-02-28,ENR.DE,0.1941747572815534
+standalone,EU,improvement_q50_capacity,2025-02-28,IFX.DE,0.1941747572815534
+standalone,EU,improvement_q50_capacity,2025-02-28,NXPI,0.20873786407766992
+standalone,EU,improvement_q50_capacity,2025-02-28,STMPA.PA,0.1941747572815534
+standalone,EU,improvement_q50_capacity,2025-02-28,CASH,0
+standalone,EU,improvement_q50_capacity,2025-03-31,ASML,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-03-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-03-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-03-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2025-03-31,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2025-03-31,CASH,0
+standalone,EU,improvement_q50_capacity,2025-04-30,ASML,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-04-30,ENEL.MI,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2025-04-30,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-04-30,IFX.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-04-30,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2025-04-30,CASH,0
+standalone,EU,improvement_q50_capacity,2025-05-31,ASML,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-05-31,ENEL.MI,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2025-05-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-05-31,IFX.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2025-05-31,STMPA.PA,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2025-05-31,CASH,0
+standalone,EU,improvement_q50_capacity,2025-06-30,AIR.PA,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2025-06-30,ASML,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2025-06-30,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2025-06-30,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2025-06-30,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2025-06-30,STMPA.PA,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2025-06-30,CASH,0
+standalone,EU,improvement_q50_capacity,2025-07-31,AIR.PA,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2025-07-31,ASML,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2025-07-31,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2025-07-31,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2025-07-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2025-07-31,STMPA.PA,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2025-07-31,CASH,0
+standalone,EU,improvement_q50_capacity,2025-08-31,AIR.PA,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2025-08-31,ASML,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2025-08-31,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2025-08-31,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2025-08-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2025-08-31,STMPA.PA,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2025-08-31,CASH,0
+standalone,EU,improvement_q50_capacity,2025-09-30,ASML,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-09-30,ENEL.MI,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-09-30,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-09-30,IFX.DE,0.23923444976076552
+standalone,EU,improvement_q50_capacity,2025-09-30,CASH,0
+standalone,EU,improvement_q50_capacity,2025-10-31,ASML,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-10-31,ENEL.MI,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-10-31,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-10-31,IFX.DE,0.23923444976076552
+standalone,EU,improvement_q50_capacity,2025-10-31,CASH,0
+standalone,EU,improvement_q50_capacity,2025-11-30,ASML,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-11-30,ENEL.MI,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-11-30,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-11-30,IFX.DE,0.23923444976076552
+standalone,EU,improvement_q50_capacity,2025-11-30,CASH,0
+standalone,EU,improvement_q50_capacity,2025-12-31,ASML,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-12-31,ENEL.MI,0.23923444976076552
+standalone,EU,improvement_q50_capacity,2025-12-31,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-12-31,IFX.DE,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2025-12-31,CASH,0
+standalone,EU,improvement_q50_capacity,2026-01-31,ASML,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2026-01-31,ENEL.MI,0.23923444976076552
+standalone,EU,improvement_q50_capacity,2026-01-31,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2026-01-31,IFX.DE,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2026-01-31,CASH,0
+standalone,EU,improvement_q50_capacity,2026-02-28,ASML,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2026-02-28,ENEL.MI,0.23923444976076552
+standalone,EU,improvement_q50_capacity,2026-02-28,ENR.DE,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2026-02-28,IFX.DE,0.2535885167464115
+standalone,EU,improvement_q50_capacity,2026-02-28,CASH,0
+standalone,EU,improvement_q50_capacity,2026-03-31,ASML,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2026-03-31,ENEL.MI,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2026-03-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2026-03-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2026-03-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2026-03-31,CASH,0
+standalone,EU,improvement_q50_capacity,2026-04-30,ASML,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2026-04-30,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2026-04-30,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2026-04-30,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2026-04-30,NXPI,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2026-04-30,CASH,0
+standalone,EU,improvement_q50_capacity,2026-05-31,ASML,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2026-05-31,ENEL.MI,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2026-05-31,ENR.DE,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2026-05-31,IFX.DE,0.19138755980861244
+standalone,EU,improvement_q50_capacity,2026-05-31,NXPI,0.2057416267942584
+standalone,EU,improvement_q50_capacity,2026-05-31,CASH,0
+standalone,EU,improvement_q50_capacity,2026-06-30,ASML,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-06-30,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-06-30,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-06-30,IFX.DE,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-06-30,NXPI,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-06-30,ORSTED.CO,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-06-30,CASH,0
+standalone,EU,improvement_q50_capacity,2026-07-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-07-31,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-07-31,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-07-31,IFX.DE,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-07-31,NXPI,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-07-31,ORSTED.CO,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-07-31,CASH,0
+standalone,EU,improvement_q50_capacity,2026-08-31,ASML,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2026-08-31,ENEL.MI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2026-08-31,ENR.DE,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2026-08-31,IFX.DE,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2026-08-31,NXPI,0.16181229773462785
+standalone,EU,improvement_q50_capacity,2026-08-31,ORSTED.CO,0.17637540453074435
+standalone,EU,improvement_q50_capacity,2026-08-31,CASH,0
+standalone,EU,improvement_q50_capacity,2026-09-30,AIR.PA,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-09-30,ASML,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-09-30,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-09-30,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-09-30,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-09-30,NXPI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-09-30,CASH,0
+standalone,EU,improvement_q50_capacity,2026-10-31,AIR.PA,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-10-31,ASML,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-10-31,ENEL.MI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-10-31,ENR.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-10-31,IFX.DE,0.17384370015948963
+standalone,EU,improvement_q50_capacity,2026-10-31,NXPI,0.1594896331738437
+standalone,EU,improvement_q50_capacity,2026-10-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2024-12-31,LRCX,0.35
+combined sleeve,CHIPS,improvement_q75,2024-12-31,TSM,0.35
+combined sleeve,CHIPS,improvement_q75,2024-12-31,CASH,0.30000000000000004
+combined sleeve,CHIPS,improvement_q75,2025-01-31,LRCX,0.35
+combined sleeve,CHIPS,improvement_q75,2025-01-31,TSM,0.35
+combined sleeve,CHIPS,improvement_q75,2025-01-31,CASH,0.30000000000000004
+combined sleeve,CHIPS,improvement_q75,2025-02-28,LRCX,0.35
+combined sleeve,CHIPS,improvement_q75,2025-02-28,TSM,0.35
+combined sleeve,CHIPS,improvement_q75,2025-02-28,CASH,0.30000000000000004
+combined sleeve,CHIPS,improvement_q75,2025-03-31,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-03-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-03-31,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-03-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2025-04-30,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-04-30,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-04-30,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-04-30,CASH,0
+combined sleeve,CHIPS,improvement_q75,2025-05-31,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-05-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-05-31,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-05-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2025-06-30,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-06-30,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-06-30,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-06-30,CASH,0
+combined sleeve,CHIPS,improvement_q75,2025-07-31,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-07-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-07-31,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-07-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2025-08-31,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-08-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-08-31,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-08-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2025-09-30,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-09-30,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-09-30,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-09-30,CASH,0
+combined sleeve,CHIPS,improvement_q75,2025-10-31,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-10-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-10-31,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-10-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2025-11-30,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-11-30,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-11-30,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-11-30,CASH,0
+combined sleeve,CHIPS,improvement_q75,2025-12-31,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2025-12-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-12-31,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2025-12-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-01-31,LRCX,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2026-01-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-01-31,TSM,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-01-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-02-28,LRCX,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-02-28,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-02-28,TSM,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2026-02-28,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-03-31,LRCX,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-03-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-03-31,TSM,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2026-03-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-04-30,LRCX,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-04-30,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-04-30,TSM,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2026-04-30,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-05-31,LRCX,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-05-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-05-31,TSM,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2026-05-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-06-30,LRCX,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-06-30,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-06-30,TSM,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2026-06-30,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-07-31,LRCX,0.34318555008210183
+combined sleeve,CHIPS,improvement_q75,2026-07-31,MU,0.3284072249589491
+combined sleeve,CHIPS,improvement_q75,2026-07-31,TSM,0.3284072249589491
+combined sleeve,CHIPS,improvement_q75,2026-07-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-08-31,LRCX,0.3284072249589491
+combined sleeve,CHIPS,improvement_q75,2026-08-31,MU,0.34318555008210183
+combined sleeve,CHIPS,improvement_q75,2026-08-31,TSM,0.3284072249589491
+combined sleeve,CHIPS,improvement_q75,2026-08-31,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-09-30,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-09-30,TSM,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2026-09-30,TXN,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-09-30,CASH,0
+combined sleeve,CHIPS,improvement_q75,2026-10-31,MU,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-10-31,TSM,0.32362459546925565
+combined sleeve,CHIPS,improvement_q75,2026-10-31,TXN,0.33818770226537215
+combined sleeve,CHIPS,improvement_q75,2026-10-31,CASH,0
+combined sleeve,IRA,momentum_exit,2024-12-31,BE,0.2
+combined sleeve,IRA,momentum_exit,2024-12-31,ENPH,0.2
+combined sleeve,IRA,momentum_exit,2024-12-31,FSLR,0.2
+combined sleeve,IRA,momentum_exit,2024-12-31,GEV,0.2
+combined sleeve,IRA,momentum_exit,2024-12-31,NEE,0.2
+combined sleeve,IRA,momentum_exit,2024-12-31,CASH,0
+combined sleeve,IRA,momentum_exit,2025-01-31,BE,0.2
+combined sleeve,IRA,momentum_exit,2025-01-31,ENPH,0.2
+combined sleeve,IRA,momentum_exit,2025-01-31,FSLR,0.2
+combined sleeve,IRA,momentum_exit,2025-01-31,GEV,0.2
+combined sleeve,IRA,momentum_exit,2025-01-31,NEE,0.2
+combined sleeve,IRA,momentum_exit,2025-01-31,CASH,0
+combined sleeve,IRA,momentum_exit,2025-02-28,BE,0.2
+combined sleeve,IRA,momentum_exit,2025-02-28,ENPH,0.2
+combined sleeve,IRA,momentum_exit,2025-02-28,FSLR,0.2
+combined sleeve,IRA,momentum_exit,2025-02-28,GEV,0.2
+combined sleeve,IRA,momentum_exit,2025-02-28,NEE,0.2
+combined sleeve,IRA,momentum_exit,2025-02-28,CASH,0
+combined sleeve,IRA,momentum_exit,2025-03-31,BE,0.2
+combined sleeve,IRA,momentum_exit,2025-03-31,FSLR,0.2
+combined sleeve,IRA,momentum_exit,2025-03-31,GEV,0.2
+combined sleeve,IRA,momentum_exit,2025-03-31,NEE,0.2
+combined sleeve,IRA,momentum_exit,2025-03-31,PLUG,0.2
+combined sleeve,IRA,momentum_exit,2025-03-31,CASH,0
+combined sleeve,IRA,momentum_exit,2025-04-30,BE,0.2
+combined sleeve,IRA,momentum_exit,2025-04-30,FSLR,0.2
+combined sleeve,IRA,momentum_exit,2025-04-30,GEV,0.2
+combined sleeve,IRA,momentum_exit,2025-04-30,NEE,0.2
+combined sleeve,IRA,momentum_exit,2025-04-30,PLUG,0.2
+combined sleeve,IRA,momentum_exit,2025-04-30,CASH,0
+combined sleeve,IRA,momentum_exit,2025-05-31,BE,0.2
+combined sleeve,IRA,momentum_exit,2025-05-31,FSLR,0.2
+combined sleeve,IRA,momentum_exit,2025-05-31,GEV,0.2
+combined sleeve,IRA,momentum_exit,2025-05-31,NEE,0.2
+combined sleeve,IRA,momentum_exit,2025-05-31,PLUG,0.2
+combined sleeve,IRA,momentum_exit,2025-05-31,CASH,0
+combined sleeve,IRA,momentum_exit,2025-06-30,BE,0.25
+combined sleeve,IRA,momentum_exit,2025-06-30,FSLR,0.25
+combined sleeve,IRA,momentum_exit,2025-06-30,GEV,0.25
+combined sleeve,IRA,momentum_exit,2025-06-30,NEE,0.25
+combined sleeve,IRA,momentum_exit,2025-06-30,CASH,0
+combined sleeve,IRA,momentum_exit,2025-07-31,BE,0.25
+combined sleeve,IRA,momentum_exit,2025-07-31,FSLR,0.25
+combined sleeve,IRA,momentum_exit,2025-07-31,GEV,0.25
+combined sleeve,IRA,momentum_exit,2025-07-31,NEE,0.25
+combined sleeve,IRA,momentum_exit,2025-07-31,CASH,0
+combined sleeve,IRA,momentum_exit,2025-08-31,BE,0.25
+combined sleeve,IRA,momentum_exit,2025-08-31,FSLR,0.25
+combined sleeve,IRA,momentum_exit,2025-08-31,GEV,0.25
+combined sleeve,IRA,momentum_exit,2025-08-31,NEE,0.25
+combined sleeve,IRA,momentum_exit,2025-08-31,CASH,0
+combined sleeve,IRA,momentum_exit,2025-09-30,BE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-09-30,GEV,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-09-30,NEE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-09-30,CASH,0
+combined sleeve,IRA,momentum_exit,2025-10-31,BE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-10-31,GEV,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-10-31,NEE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-10-31,CASH,0
+combined sleeve,IRA,momentum_exit,2025-11-30,BE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-11-30,GEV,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-11-30,NEE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-11-30,CASH,0
+combined sleeve,IRA,momentum_exit,2025-12-31,BE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-12-31,GEV,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-12-31,PLUG,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2025-12-31,CASH,0
+combined sleeve,IRA,momentum_exit,2026-01-31,BE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-01-31,GEV,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-01-31,PLUG,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-01-31,CASH,0
+combined sleeve,IRA,momentum_exit,2026-02-28,BE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-02-28,GEV,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-02-28,PLUG,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-02-28,CASH,0
+combined sleeve,IRA,momentum_exit,2026-03-31,BE,0.25
+combined sleeve,IRA,momentum_exit,2026-03-31,FSLR,0.25
+combined sleeve,IRA,momentum_exit,2026-03-31,GEV,0.25
+combined sleeve,IRA,momentum_exit,2026-03-31,PLUG,0.25
+combined sleeve,IRA,momentum_exit,2026-03-31,CASH,0
+combined sleeve,IRA,momentum_exit,2026-04-30,BE,0.25
+combined sleeve,IRA,momentum_exit,2026-04-30,FSLR,0.25
+combined sleeve,IRA,momentum_exit,2026-04-30,GEV,0.25
+combined sleeve,IRA,momentum_exit,2026-04-30,PLUG,0.25
+combined sleeve,IRA,momentum_exit,2026-04-30,CASH,0
+combined sleeve,IRA,momentum_exit,2026-05-31,BE,0.25
+combined sleeve,IRA,momentum_exit,2026-05-31,FSLR,0.25
+combined sleeve,IRA,momentum_exit,2026-05-31,GEV,0.25
+combined sleeve,IRA,momentum_exit,2026-05-31,PLUG,0.25
+combined sleeve,IRA,momentum_exit,2026-05-31,CASH,0
+combined sleeve,IRA,momentum_exit,2026-06-30,BE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-06-30,GEV,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-06-30,PLUG,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-06-30,CASH,0
+combined sleeve,IRA,momentum_exit,2026-07-31,BE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-07-31,GEV,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-07-31,PLUG,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-07-31,CASH,0
+combined sleeve,IRA,momentum_exit,2026-08-31,BE,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-08-31,GEV,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-08-31,PLUG,0.3333333333333333
+combined sleeve,IRA,momentum_exit,2026-08-31,CASH,0
+combined sleeve,IRA,momentum_exit,2026-09-30,BE,0.25
+combined sleeve,IRA,momentum_exit,2026-09-30,GEV,0.25
+combined sleeve,IRA,momentum_exit,2026-09-30,NEE,0.25
+combined sleeve,IRA,momentum_exit,2026-09-30,PLUG,0.25
+combined sleeve,IRA,momentum_exit,2026-09-30,CASH,0
+combined sleeve,IRA,momentum_exit,2026-10-31,BE,0.25
+combined sleeve,IRA,momentum_exit,2026-10-31,GEV,0.25
+combined sleeve,IRA,momentum_exit,2026-10-31,NEE,0.25
+combined sleeve,IRA,momentum_exit,2026-10-31,PLUG,0.25
+combined sleeve,IRA,momentum_exit,2026-10-31,CASH,0
+combined sleeve,MAT,momentum_q75,2024-12-31,CENX,0.25
+combined sleeve,MAT,momentum_q75,2024-12-31,IPX,0.25
+combined sleeve,MAT,momentum_q75,2024-12-31,LEU,0.25
+combined sleeve,MAT,momentum_q75,2024-12-31,PPTA,0.25
+combined sleeve,MAT,momentum_q75,2024-12-31,CASH,0
+combined sleeve,MAT,momentum_q75,2025-01-31,CENX,0.25
+combined sleeve,MAT,momentum_q75,2025-01-31,IPX,0.25
+combined sleeve,MAT,momentum_q75,2025-01-31,LEU,0.25
+combined sleeve,MAT,momentum_q75,2025-01-31,PPTA,0.25
+combined sleeve,MAT,momentum_q75,2025-01-31,CASH,0
+combined sleeve,MAT,momentum_q75,2025-02-28,CENX,0.25
+combined sleeve,MAT,momentum_q75,2025-02-28,IPX,0.25
+combined sleeve,MAT,momentum_q75,2025-02-28,LEU,0.25
+combined sleeve,MAT,momentum_q75,2025-02-28,PPTA,0.25
+combined sleeve,MAT,momentum_q75,2025-02-28,CASH,0
+combined sleeve,MAT,momentum_q75,2025-03-31,CENX,0.25
+combined sleeve,MAT,momentum_q75,2025-03-31,IPX,0.25
+combined sleeve,MAT,momentum_q75,2025-03-31,LEU,0.25
+combined sleeve,MAT,momentum_q75,2025-03-31,PPTA,0.25
+combined sleeve,MAT,momentum_q75,2025-03-31,CASH,0
+combined sleeve,MAT,momentum_q75,2025-04-30,CENX,0.25
+combined sleeve,MAT,momentum_q75,2025-04-30,IPX,0.25
+combined sleeve,MAT,momentum_q75,2025-04-30,LEU,0.25
+combined sleeve,MAT,momentum_q75,2025-04-30,PPTA,0.25
+combined sleeve,MAT,momentum_q75,2025-04-30,CASH,0
+combined sleeve,MAT,momentum_q75,2025-05-31,CENX,0.25
+combined sleeve,MAT,momentum_q75,2025-05-31,IPX,0.25
+combined sleeve,MAT,momentum_q75,2025-05-31,LEU,0.25
+combined sleeve,MAT,momentum_q75,2025-05-31,PPTA,0.25
+combined sleeve,MAT,momentum_q75,2025-05-31,CASH,0
+combined sleeve,MAT,momentum_q75,2025-06-30,CENX,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-06-30,GEV,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-06-30,IPX,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-06-30,LEU,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-06-30,MP,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-06-30,PPTA,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-06-30,CASH,0
+combined sleeve,MAT,momentum_q75,2025-07-31,CENX,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-07-31,GEV,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-07-31,IPX,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-07-31,LEU,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-07-31,MP,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-07-31,PPTA,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-07-31,CASH,0
+combined sleeve,MAT,momentum_q75,2025-08-31,CENX,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-08-31,GEV,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-08-31,IPX,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-08-31,LEU,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-08-31,MP,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-08-31,PPTA,0.16666666666666666
+combined sleeve,MAT,momentum_q75,2025-08-31,CASH,0
+combined sleeve,MAT,momentum_q75,2025-09-30,CENX,0.125
+combined sleeve,MAT,momentum_q75,2025-09-30,GEV,0.125
+combined sleeve,MAT,momentum_q75,2025-09-30,IPX,0.125
+combined sleeve,MAT,momentum_q75,2025-09-30,LEU,0.125
+combined sleeve,MAT,momentum_q75,2025-09-30,MP,0.125
+combined sleeve,MAT,momentum_q75,2025-09-30,PPTA,0.125
+combined sleeve,MAT,momentum_q75,2025-09-30,SLDP,0.125
+combined sleeve,MAT,momentum_q75,2025-09-30,UAMY,0.125
+combined sleeve,MAT,momentum_q75,2025-09-30,CASH,0
+combined sleeve,MAT,momentum_q75,2025-10-31,CENX,0.125
+combined sleeve,MAT,momentum_q75,2025-10-31,GEV,0.125
+combined sleeve,MAT,momentum_q75,2025-10-31,IPX,0.125
+combined sleeve,MAT,momentum_q75,2025-10-31,LEU,0.125
+combined sleeve,MAT,momentum_q75,2025-10-31,MP,0.125
+combined sleeve,MAT,momentum_q75,2025-10-31,PPTA,0.125
+combined sleeve,MAT,momentum_q75,2025-10-31,SLDP,0.125
+combined sleeve,MAT,momentum_q75,2025-10-31,UAMY,0.125
+combined sleeve,MAT,momentum_q75,2025-10-31,CASH,0
+combined sleeve,MAT,momentum_q75,2025-11-30,CENX,0.125
+combined sleeve,MAT,momentum_q75,2025-11-30,GEV,0.125
+combined sleeve,MAT,momentum_q75,2025-11-30,IPX,0.125
+combined sleeve,MAT,momentum_q75,2025-11-30,LEU,0.125
+combined sleeve,MAT,momentum_q75,2025-11-30,MP,0.125
+combined sleeve,MAT,momentum_q75,2025-11-30,PPTA,0.125
+combined sleeve,MAT,momentum_q75,2025-11-30,SLDP,0.125
+combined sleeve,MAT,momentum_q75,2025-11-30,UAMY,0.125
+combined sleeve,MAT,momentum_q75,2025-11-30,CASH,0
+combined sleeve,MAT,momentum_q75,2025-12-31,ABAT,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,CENX,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,GEV,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,IPX,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,LEU,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,MP,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,NB,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,PPTA,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,SLDP,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,UAMY,0.1
+combined sleeve,MAT,momentum_q75,2025-12-31,CASH,0
+combined sleeve,MAT,momentum_q75,2026-01-31,ABAT,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,CENX,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,GEV,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,IPX,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,LEU,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,MP,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,NB,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,PPTA,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,SLDP,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,UAMY,0.1
+combined sleeve,MAT,momentum_q75,2026-01-31,CASH,0
+combined sleeve,MAT,momentum_q75,2026-02-28,ABAT,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,CENX,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,GEV,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,IPX,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,LEU,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,MP,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,NB,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,PPTA,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,SLDP,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,UAMY,0.1
+combined sleeve,MAT,momentum_q75,2026-02-28,CASH,0
+combined sleeve,MAT,momentum_q75,2026-03-31,ABAT,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,CENX,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,FLNC,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,GEV,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,IPX,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,LEU,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,MP,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,NB,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,PPTA,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,SLDP,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,UAMY,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-03-31,CASH,0
+combined sleeve,MAT,momentum_q75,2026-04-30,ABAT,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,CENX,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,FLNC,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,GEV,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,IPX,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,LEU,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,MP,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,NB,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,PPTA,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,SLDP,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,UAMY,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-04-30,CASH,0
+combined sleeve,MAT,momentum_q75,2026-05-31,ABAT,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,CENX,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,FLNC,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,GEV,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,IPX,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,LEU,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,MP,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,NB,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,PPTA,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,SLDP,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,UAMY,0.09090909090909091
+combined sleeve,MAT,momentum_q75,2026-05-31,CASH,0
+combined sleeve,MAT,momentum_q75,2026-06-30,ABAT,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,ALB,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,CENX,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,FLNC,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,GEV,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,LEU,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,MP,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,NB,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,PPTA,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,SLDP,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,UAMY,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,USAR,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-06-30,CASH,0
+combined sleeve,MAT,momentum_q75,2026-07-31,ABAT,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,ALB,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,CENX,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,FLNC,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,GEV,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,LEU,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,MP,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,NB,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,PPTA,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,SLDP,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,UAMY,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,USAR,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-07-31,CASH,0
+combined sleeve,MAT,momentum_q75,2026-08-31,ABAT,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,ALB,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,CENX,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,FLNC,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,GEV,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,LEU,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,MP,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,NB,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,PPTA,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,SLDP,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,UAMY,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,USAR,0.08333333333333333
+combined sleeve,MAT,momentum_q75,2026-08-31,CASH,0
+combined sleeve,MAT,momentum_q75,2026-09-30,AA,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,ABAT,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,ALB,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,CENX,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,ENS,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,FLNC,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,GEV,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,LEU,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,NB,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,PPTA,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,TMQ,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,UAMY,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,USAR,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-09-30,CASH,0
+combined sleeve,MAT,momentum_q75,2026-10-31,AA,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,ABAT,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,ALB,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,CENX,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,ENS,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,FLNC,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,GEV,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,LEU,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,NB,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,PPTA,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,TMQ,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,UAMY,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,USAR,0.07692307692307693
+combined sleeve,MAT,momentum_q75,2026-10-31,CASH,0

@@ -1,0 +1,32 @@
+{
+  "US": {
+    "inception": "2022-08-09",
+    "window_start": "2022-09-30",
+    "cost_bps": 10,
+    "tax_rate": 0.21,
+    "baskets": {
+      "chips": {"label": "CHIPS Act", "budget": 0.60, "etf": "SOXX",
+                "tickers": ["AMAT", "GFS", "INTC", "LRCX", "MCHP", "MU", "TSM", "TXN"]},
+      "ira": {"label": "IRA", "budget": 0.40, "etf": "ICLN",
+              "tickers": ["BE", "ENPH", "ETN", "FSLR", "GEV", "LIN", "NEE", "PLUG"]}
+    },
+    "indirect": {"AMAT": "chips", "LRCX": "chips"},
+    "no_decision": {"ETN": "ira", "LIN": "ira"},
+    "clusters": {"arizona": ["TSM", "INTC", "AMAT", "LRCX"]}
+  },
+  "EU": {
+    "inception": "2021-10-12",
+    "window_start": "2021-09-30",
+    "cost_bps": 15,
+    "tax_rate": 0.25,
+    "baskets": {
+      "industrial_semis": {"label": "Industrial and semiconductors", "budget": 0.50, "etf": "EXV3.DE",
+                           "tickers": ["STMPA.PA", "IFX.DE", "NXPI", "ASML", "AMS.SW", "AIR.PA", "SAF.PA"]},
+      "green": {"label": "Green energy", "budget": 0.50, "etf": "IQQH.DE",
+                "tickers": ["ENEL.MI", "ORSTED.CO", "VWS.CO", "ENR.DE", "NEL.OL", "ALFEN.AS", "EDF.PA", "VIE.PA"]}
+    },
+    "indirect": {},
+    "no_decision": {"SAF.PA": "industrial_semis", "VIE.PA": "green", "ALFEN.AS": "green", "VWS.CO": "green"},
+    "clusters": {"dresden": ["IFX.DE", "NXPI"], "toulouse_crolles": ["AIR.PA", "SAF.PA", "STMPA.PA"]}
+  }
+}

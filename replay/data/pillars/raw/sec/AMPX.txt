@@ -1,0 +1,28 @@
+[us-gaap/CashAndCashEquivalentsAtCarryingValue] https://data.sec.gov/api/xbrl/companyconcept/CIK0001899287/us-gaap/CashAndCashEquivalentsAtCarryingValue.json
+# unit USD; fields end,val,form,filed; annual forms, earliest filing per end
+2021-12-31,11489000,10-K,2023-03-30
+2022-12-31,69696000,10-K,2023-03-30
+2023-12-31,45761000,10-K,2024-03-28
+2024-12-31,55155000,10-K,2025-03-20
+2025-12-31,90465000,10-K,2026-03-06
+[us-gaap/StockholdersEquity] https://data.sec.gov/api/xbrl/companyconcept/CIK0001899287/us-gaap/StockholdersEquity.json
+# unit USD; fields end,val,form,filed; annual forms, month-end dates, earliest filing per end
+2020-12-31,1169000,10-K,2023-03-30
+2021-12-31,13858000,10-K,2023-03-30
+2022-12-31,73033000,10-K,2023-03-30
+2023-12-31,59800000,10-K,2024-03-28
+2024-12-31,69472000,10-K,2025-03-20
+2025-12-31,103815000,10-K,2026-03-06
+[dei/EntityCommonStockSharesOutstanding] https://data.sec.gov/api/xbrl/companyconcept/CIK0001899287/dei/EntityCommonStockSharesOutstanding.json
+# fields end,val,form,filed; end is the cover-page date; annual forms and amendments
+2023-03-16,84630114,10-K,2023-03-30
+2024-03-22,91597817,10-K,2024-03-28
+2025-03-13,117926808,10-K,2025-03-20
+2026-02-27,137019004,10-K,2026-03-06
+[us-gaap/ResearchAndDevelopmentExpense] https://data.sec.gov/api/xbrl/companyconcept/CIK0001899287/us-gaap/ResearchAndDevelopmentExpense.json
+# unit USD; fields start,end,val,form,filed; annual forms, 350-380 day periods, earliest filing per period
+2021-01-01,2021-12-31,1450000,10-K,2023-03-30
+2022-01-01,2022-12-31,2030000,10-K,2023-03-30
+2023-01-01,2023-12-31,3677000,10-K,2024-03-28
+2024-01-01,2024-12-31,7344000,10-K,2025-03-20
+2025-01-01,2025-12-31,9430000,10-K,2026-03-06

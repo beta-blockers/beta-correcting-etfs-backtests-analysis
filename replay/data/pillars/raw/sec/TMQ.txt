@@ -1,0 +1,39 @@
+[us-gaap/CashAndCashEquivalentsAtCarryingValue] https://data.sec.gov/api/xbrl/companyconcept/CIK0001543418/us-gaap/CashAndCashEquivalentsAtCarryingValue.json
+# unit USD; fields end,val,form,filed; annual forms, earliest filing per end
+2016-11-30,7340000,10-K,2017-02-03
+2017-11-30,5391000,10-K,2018-02-02
+2018-11-30,22991000,10-K,2019-02-11
+2019-11-30,19174000,10-K,2020-02-13
+2020-11-30,11125000,10-K,2021-02-12
+2021-11-30,6308000,10-K,2022-02-11
+2023-11-30,2590000,10-K,2025-02-14
+2024-11-30,25834000,10-K,2025-02-14
+2025-11-30,51613000,10-K,2026-02-17
+[us-gaap/StockholdersEquity] https://data.sec.gov/api/xbrl/companyconcept/CIK0001543418/us-gaap/StockholdersEquity.json
+# unit USD; fields end,val,form,filed; annual forms, month-end dates, earliest filing per end
+2016-11-30,46154000,10-K,2017-02-03
+2017-11-30,25665000,10-K,2018-02-02
+2018-11-30,32202000,10-K,2019-02-11
+2019-11-30,18263000,10-K,2020-02-13
+2020-11-30,183811000,10-K,2021-02-12
+2021-11-30,166039000,10-K,2022-02-11
+2022-11-30,145428000,10-K,2023-02-14
+2023-11-30,137555000,10-K,2024-02-09
+2024-11-30,132794000,10-K,2025-02-14
+2025-11-30,124121000,10-K,2026-02-17
+[dei/EntityCommonStockSharesOutstanding] https://data.sec.gov/api/xbrl/companyconcept/CIK0001543418/dei/EntityCommonStockSharesOutstanding.json
+# fields end,val,form,filed; end is the cover-page date; annual forms and amendments
+2016-02-05,104979820,10-K,2016-02-08
+2017-02-02,105501761,10-K,2017-02-03
+2018-02-01,106536276,10-K,2018-02-02
+2019-02-08,131585612,10-K,2019-02-11
+2020-02-12,140659776,10-K,2020-02-13
+2021-02-12,144185729,10-K,2021-02-12
+2022-02-11,145464286,10-K,2022-02-11
+2023-02-14,148722699,10-K,2023-02-14
+2024-02-09,159749073,10-K,2024-02-09
+2025-02-14,163941185,10-K,2025-02-14
+2026-02-17,172545639,10-K,2026-02-17
+[us-gaap/ResearchAndDevelopmentExpense] https://data.sec.gov/api/xbrl/companyconcept/CIK0001543418/us-gaap/ResearchAndDevelopmentExpense.json
+# unit USD; fields start,end,val,form,filed; annual forms, 350-380 day periods, earliest filing per period
+2019-12-01,2020-11-30,1065000,10-K,2021-02-12

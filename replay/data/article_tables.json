@@ -1,0 +1,1255 @@
+{
+ "EU_CX": {
+  "AIR.PA": [
+   [
+    "2021-Q4",
+    2870,
+    3500
+   ]
+  ],
+  "ALFEN.AS": [
+   [
+    "2022-Q2",
+    82,
+    150
+   ]
+  ],
+  "AMS.VI": [
+   [
+    "2024-Q1",
+    200,
+    400
+   ]
+  ],
+  "ASML": [
+   [
+    "2021-Q4",
+    1425,
+    1500
+   ]
+  ],
+  "ENR.DE": [
+   [
+    "2022-Q2",
+    900,
+    3000
+   ],
+   [
+    "2024-Q4",
+    1860,
+    3000
+   ]
+  ],
+  "NEL.OL": [
+   [
+    "2022-Q2",
+    90,
+    300
+   ]
+  ],
+  "SAF.PA": [
+   [
+    "2021-Q4",
+    1584,
+    1800
+   ]
+  ],
+  "STM.PA": [
+   [
+    "2021-Q4",
+    1600,
+    2000
+   ]
+  ]
+ },
+ "EU_ROIC": {
+  "AIR.PA": [
+   [
+    "2021-Q4",
+    0.08
+   ],
+   [
+    "2024-Q2",
+    0.14
+   ]
+  ],
+  "ALFEN.AS": [
+   [
+    "2022-Q2",
+    0.06
+   ],
+   [
+    "2024-Q2",
+    0.02
+   ]
+  ],
+  "AMS.VI": [
+   [
+    "2024-Q1",
+    0.0
+   ],
+   [
+    "2024-Q4",
+    -0.03
+   ]
+  ],
+  "ASML": [
+   [
+    "2021-Q4",
+    0.22
+   ],
+   [
+    "2025-Q1",
+    0.25
+   ]
+  ],
+  "EDF.PA": [
+   [
+    "2021-Q4",
+    0.04
+   ]
+  ],
+  "ENEL.MI": [
+   [
+    "2022-Q2",
+    0.08
+   ]
+  ],
+  "ENR.DE": [
+   [
+    "2022-Q2",
+    -0.08
+   ],
+   [
+    "2023-Q2",
+    -0.22
+   ],
+   [
+    "2023-Q4",
+    -0.05
+   ],
+   [
+    "2024-Q4",
+    0.02
+   ],
+   [
+    "2025-Q1",
+    0.06
+   ]
+  ],
+  "IFX.DE": [
+   [
+    "2023-Q2",
+    0.12
+   ],
+   [
+    "2025-Q1",
+    0.13
+   ]
+  ],
+  "NEL.OL": [
+   [
+    "2022-Q2",
+    -0.15
+   ],
+   [
+    "2023-Q2",
+    -0.2
+   ]
+  ],
+  "NXPI": [
+   [
+    "2023-Q2",
+    0.1
+   ]
+  ],
+  "ORSTED.CO": [
+   [
+    "2022-Q2",
+    0.1
+   ],
+   [
+    "2023-Q4",
+    0.03
+   ]
+  ],
+  "SAF.PA": [
+   [
+    "2021-Q4",
+    0.12
+   ],
+   [
+    "2024-Q2",
+    0.16
+   ]
+  ],
+  "STM.PA": [
+   [
+    "2021-Q4",
+    0.14
+   ],
+   [
+    "2023-Q4",
+    0.1
+   ],
+   [
+    "2024-Q2",
+    0.06
+   ],
+   [
+    "2025-Q1",
+    0.08
+   ]
+  ],
+  "VIE.PA": [
+   [
+    "2021-Q4",
+    0.09
+   ]
+  ],
+  "VWS.CO": [
+   [
+    "2022-Q2",
+    0.05
+   ],
+   [
+    "2024-Q2",
+    0.03
+   ]
+  ]
+ },
+ "EU_STATIC": {
+  "AIR.PA": {
+   "board": 0.72,
+   "campaign": 0.5,
+   "consist": 0.78,
+   "cust": 0,
+   "insider": 0.001,
+   "io": 0.75,
+   "lic": 0.02,
+   "lobby": 3,
+   "patent": 0.7,
+   "pol_risk": 0.05,
+   "rev": 65000,
+   "revolve": 1,
+   "std": 0.55,
+   "sub_type": "grant",
+   "subst": 0.15,
+   "supp": 2,
+   "tenure": 5,
+   "track": 0.82
+  },
+  "ALFEN.AS": {
+   "board": 0.68,
+   "campaign": 0,
+   "consist": 0.48,
+   "cust": 0,
+   "insider": 0.05,
+   "io": 0.35,
+   "lic": 0.01,
+   "lobby": 0.1,
+   "patent": 0.2,
+   "pol_risk": 0.1,
+   "rev": 500,
+   "revolve": 0,
+   "std": 0.15,
+   "sub_type": "tax_credit",
+   "subst": 0.6,
+   "supp": 0,
+   "tenure": 8,
+   "track": 0.55
+  },
+  "AMS.VI": {
+   "board": 0.65,
+   "campaign": 0,
+   "consist": 0.45,
+   "cust": 1,
+   "insider": 0.01,
+   "io": 0.4,
+   "lic": 0.02,
+   "lobby": 0.3,
+   "patent": 0.4,
+   "pol_risk": 0.05,
+   "rev": 3500,
+   "revolve": 0,
+   "std": 0.25,
+   "sub_type": "grant",
+   "subst": 0.5,
+   "supp": 0,
+   "tenure": 3,
+   "track": 0.5
+  },
+  "ASML": {
+   "board": 0.78,
+   "campaign": 0.1,
+   "consist": 0.92,
+   "cust": 8,
+   "insider": 0.001,
+   "io": 0.95,
+   "lic": 0.06,
+   "lobby": 1,
+   "patent": 0.95,
+   "pol_risk": 0.03,
+   "rev": 28000,
+   "revolve": 0,
+   "std": 0.6,
+   "sub_type": "none",
+   "subst": 0.02,
+   "supp": 0,
+   "tenure": 5,
+   "track": 0.95
+  },
+  "EDF.PA": {
+   "board": 0.55,
+   "campaign": 0,
+   "consist": 0.5,
+   "cust": 0,
+   "insider": 1.0,
+   "io": 0.62,
+   "lic": 0.02,
+   "lobby": 3,
+   "patent": 0.5,
+   "pol_risk": 0.05,
+   "rev": 85000,
+   "revolve": 3,
+   "std": 0.35,
+   "sub_type": "grant",
+   "subst": 0.2,
+   "supp": 0,
+   "tenure": 2,
+   "track": 0.6
+  },
+  "ENEL.MI": {
+   "board": 0.7,
+   "campaign": 0.5,
+   "consist": 0.65,
+   "cust": 0,
+   "insider": 0.23,
+   "io": 0.6,
+   "lic": 0.01,
+   "lobby": 2,
+   "patent": 0.35,
+   "pol_risk": 0.1,
+   "rev": 90000,
+   "revolve": 2,
+   "std": 0.25,
+   "sub_type": "tax_credit",
+   "subst": 0.5,
+   "supp": 2,
+   "tenure": 3,
+   "track": 0.72
+  },
+  "ENR.DE": {
+   "board": 0.72,
+   "campaign": 0.3,
+   "consist": 0.35,
+   "cust": 2,
+   "insider": 0.25,
+   "io": 0.58,
+   "lic": 0.03,
+   "lobby": 2,
+   "patent": 0.55,
+   "pol_risk": 0.08,
+   "rev": 32000,
+   "revolve": 1,
+   "std": 0.4,
+   "sub_type": "guarantee",
+   "subst": 0.35,
+   "supp": 0,
+   "tenure": 2,
+   "track": 0.4
+  },
+  "IFX.DE": {
+   "board": 0.75,
+   "campaign": 0.1,
+   "consist": 0.8,
+   "cust": 3,
+   "insider": 0.002,
+   "io": 0.85,
+   "lic": 0.03,
+   "lobby": 1.2,
+   "patent": 0.75,
+   "pol_risk": 0.05,
+   "rev": 16000,
+   "revolve": 0,
+   "std": 0.5,
+   "sub_type": "grant",
+   "subst": 0.3,
+   "supp": 1,
+   "tenure": 4,
+   "track": 0.85
+  },
+  "NEL.OL": {
+   "board": 0.7,
+   "campaign": 0,
+   "consist": 0.25,
+   "cust": 0,
+   "insider": 0.02,
+   "io": 0.3,
+   "lic": 0.01,
+   "lobby": 0.5,
+   "patent": 0.25,
+   "pol_risk": 0.1,
+   "rev": 200,
+   "revolve": 0,
+   "std": 0.15,
+   "sub_type": "grant",
+   "subst": 0.65,
+   "supp": 0,
+   "tenure": 2,
+   "track": 0.3
+  },
+  "NXPI": {
+   "board": 0.8,
+   "campaign": 0.2,
+   "consist": 0.75,
+   "cust": 2,
+   "insider": 0.005,
+   "io": 0.72,
+   "lic": 0.02,
+   "lobby": 1,
+   "patent": 0.65,
+   "pol_risk": 0.05,
+   "rev": 13000,
+   "revolve": 0,
+   "std": 0.45,
+   "sub_type": "grant",
+   "subst": 0.4,
+   "supp": 1,
+   "tenure": 5,
+   "track": 0.78
+  },
+  "ORSTED.CO": {
+   "board": 0.8,
+   "campaign": 0.1,
+   "consist": 0.55,
+   "cust": 0,
+   "insider": 0.5,
+   "io": 0.55,
+   "lic": 0.02,
+   "lobby": 1,
+   "patent": 0.45,
+   "pol_risk": 0.1,
+   "rev": 15000,
+   "revolve": 1,
+   "std": 0.3,
+   "sub_type": "guarantee",
+   "subst": 0.4,
+   "supp": 1,
+   "tenure": 3,
+   "track": 0.62
+  },
+  "SAF.PA": {
+   "board": 0.75,
+   "campaign": 0.2,
+   "consist": 0.82,
+   "cust": 1,
+   "insider": 0.003,
+   "io": 0.78,
+   "lic": 0.03,
+   "lobby": 1.5,
+   "patent": 0.72,
+   "pol_risk": 0.05,
+   "rev": 24000,
+   "revolve": 0,
+   "std": 0.45,
+   "sub_type": "grant",
+   "subst": 0.2,
+   "supp": 0,
+   "tenure": 4,
+   "track": 0.88
+  },
+  "STM.PA": {
+   "board": 0.73,
+   "campaign": 0.2,
+   "consist": 0.72,
+   "cust": 3,
+   "insider": 0.001,
+   "io": 0.82,
+   "lic": 0.03,
+   "lobby": 1.5,
+   "patent": 0.72,
+   "pol_risk": 0.05,
+   "rev": 17000,
+   "revolve": 0,
+   "std": 0.45,
+   "sub_type": "grant",
+   "subst": 0.3,
+   "supp": 1,
+   "tenure": 6,
+   "track": 0.8
+  },
+  "VIE.PA": {
+   "board": 0.75,
+   "campaign": 0.2,
+   "consist": 0.72,
+   "cust": 0,
+   "insider": 0.005,
+   "io": 0.55,
+   "lic": 0.01,
+   "lobby": 1.5,
+   "patent": 0.42,
+   "pol_risk": 0.05,
+   "rev": 45000,
+   "revolve": 1,
+   "std": 0.25,
+   "sub_type": "grant",
+   "subst": 0.35,
+   "supp": 0,
+   "tenure": 6,
+   "track": 0.78
+  },
+  "VWS.CO": {
+   "board": 0.75,
+   "campaign": 0.1,
+   "consist": 0.5,
+   "cust": 1,
+   "insider": 0.005,
+   "io": 0.55,
+   "lic": 0.02,
+   "lobby": 0.8,
+   "patent": 0.5,
+   "pol_risk": 0.1,
+   "rev": 15000,
+   "revolve": 0,
+   "std": 0.35,
+   "sub_type": "tax_credit",
+   "subst": 0.45,
+   "supp": 0,
+   "tenure": 2,
+   "track": 0.58
+  }
+ },
+ "EU_SUB": {
+  "AIR.PA": [
+   [
+    "2021-Q4",
+    1200,
+    0,
+    100
+   ]
+  ],
+  "AMS.VI": [
+   [
+    "2024-Q1",
+    227,
+    0,
+    20
+   ]
+  ],
+  "EDF.PA": [
+   [
+    "2021-Q4",
+    1000,
+    0,
+    80
+   ]
+  ],
+  "ENR.DE": [
+   [
+    "2023-Q4",
+    0,
+    15000,
+    2000
+   ],
+   [
+    "2025-Q1",
+    0,
+    15000,
+    8000
+   ]
+  ],
+  "IFX.DE": [
+   [
+    "2023-Q2",
+    0,
+    0,
+    0
+   ],
+   [
+    "2024-Q4",
+    4460,
+    0,
+    500
+   ]
+  ],
+  "SAF.PA": [
+   [
+    "2021-Q4",
+    800,
+    0,
+    80
+   ]
+  ],
+  "STM.PA": [
+   [
+    "2022-Q4",
+    730,
+    0,
+    50
+   ],
+   [
+    "2024-Q3",
+    3630,
+    0,
+    350
+   ]
+  ],
+  "VIE.PA": [
+   [
+    "2021-Q4",
+    500,
+    0,
+    40
+   ]
+  ]
+ },
+ "US_CX": {
+  "BE": [
+   [
+    "2022-Q3",
+    100,
+    180
+   ]
+  ],
+  "ENPH": [
+   [
+    "2022-Q3",
+    90,
+    120
+   ],
+   [
+    "2023-Q2",
+    65,
+    120
+   ],
+   [
+    "2024-Q4",
+    105,
+    120
+   ]
+  ],
+  "FSLR": [
+   [
+    "2022-Q3",
+    700,
+    800
+   ],
+   [
+    "2025-Q1",
+    790,
+    800
+   ]
+  ],
+  "INTC": [
+   [
+    "2022-Q3",
+    5500,
+    7000
+   ],
+   [
+    "2024-Q2",
+    4350,
+    7500
+   ]
+  ],
+  "MU": [
+   [
+    "2022-Q3",
+    2800,
+    3500
+   ],
+   [
+    "2025-Q1",
+    3400,
+    3500
+   ]
+  ],
+  "PLUG": [
+   [
+    "2022-Q3",
+    80,
+    250
+   ]
+  ],
+  "TSM": [
+   [
+    "2022-Q3",
+    9500,
+    10000
+   ]
+  ]
+ },
+ "US_ROIC": {
+  "AMAT": [
+   [
+    "2022-Q3",
+    0.22
+   ],
+   [
+    "2025-Q1",
+    0.26
+   ]
+  ],
+  "BE": [
+   [
+    "2022-Q3",
+    0.02
+   ],
+   [
+    "2024-Q3",
+    -0.01
+   ]
+  ],
+  "ENPH": [
+   [
+    "2022-Q3",
+    0.22
+   ],
+   [
+    "2023-Q2",
+    0.06
+   ],
+   [
+    "2024-Q1",
+    0.08
+   ],
+   [
+    "2025-Q1",
+    0.15
+   ]
+  ],
+  "ETN": [
+   [
+    "2022-Q3",
+    0.15
+   ],
+   [
+    "2025-Q1",
+    0.18
+   ]
+  ],
+  "FSLR": [
+   [
+    "2022-Q3",
+    0.1
+   ],
+   [
+    "2023-Q4",
+    0.16
+   ],
+   [
+    "2025-Q1",
+    0.18
+   ]
+  ],
+  "GEV": [
+   [
+    "2024-Q2",
+    0.06
+   ],
+   [
+    "2025-Q1",
+    0.09
+   ]
+  ],
+  "GFS": [
+   [
+    "2022-Q3",
+    0.04
+   ]
+  ],
+  "INTC": [
+   [
+    "2022-Q3",
+    0.05
+   ],
+   [
+    "2023-Q4",
+    0.03
+   ],
+   [
+    "2024-Q2",
+    -0.02
+   ],
+   [
+    "2024-Q3",
+    -0.05
+   ]
+  ],
+  "LIN": [
+   [
+    "2022-Q3",
+    0.13
+   ]
+  ],
+  "LRCX": [
+   [
+    "2022-Q3",
+    0.2
+   ],
+   [
+    "2025-Q1",
+    0.24
+   ]
+  ],
+  "MCHP": [
+   [
+    "2022-Q3",
+    0.1
+   ],
+   [
+    "2025-Q1",
+    0.07
+   ]
+  ],
+  "MU": [
+   [
+    "2022-Q3",
+    0.02
+   ],
+   [
+    "2024-Q1",
+    0.1
+   ],
+   [
+    "2025-Q1",
+    0.15
+   ]
+  ],
+  "NEE": [
+   [
+    "2022-Q3",
+    0.11
+   ]
+  ],
+  "PLUG": [
+   [
+    "2022-Q3",
+    -0.18
+   ]
+  ],
+  "TSM": [
+   [
+    "2022-Q3",
+    0.18
+   ],
+   [
+    "2024-Q2",
+    0.22
+   ],
+   [
+    "2025-Q1",
+    0.25
+   ]
+  ],
+  "TXN": [
+   [
+    "2022-Q3",
+    0.15
+   ]
+  ]
+ },
+ "US_STATIC": {
+  "AMAT": {
+   "board": 0.8,
+   "campaign": 0.3,
+   "consist": 0.88,
+   "cust": 6,
+   "insider": 0.005,
+   "io": 0.9,
+   "lic": 0.04,
+   "lobby": 2,
+   "patent": 0.85,
+   "pol_risk": 0.05,
+   "rev": 27000,
+   "revolve": 0,
+   "std": 0.55,
+   "sub_type": "none",
+   "subst": 0.2,
+   "supp": 0,
+   "tenure": 10,
+   "track": 0.92
+  },
+  "BE": {
+   "board": 0.72,
+   "campaign": 0.2,
+   "consist": 0.45,
+   "cust": 0,
+   "insider": 0.03,
+   "io": 0.4,
+   "lic": 0.03,
+   "lobby": 1,
+   "patent": 0.45,
+   "pol_risk": 0.15,
+   "rev": 1200,
+   "revolve": 1,
+   "std": 0.2,
+   "sub_type": "tax_credit",
+   "subst": 0.55,
+   "supp": 0,
+   "tenure": 5,
+   "track": 0.5
+  },
+  "ENPH": {
+   "board": 0.78,
+   "campaign": 0.1,
+   "consist": 0.55,
+   "cust": 1,
+   "insider": 0.02,
+   "io": 0.55,
+   "lic": 0.02,
+   "lobby": 0.8,
+   "patent": 0.55,
+   "pol_risk": 0.15,
+   "rev": 2300,
+   "revolve": 0,
+   "std": 0.25,
+   "sub_type": "tax_credit",
+   "subst": 0.55,
+   "supp": 0,
+   "tenure": 7,
+   "track": 0.65
+  },
+  "ETN": {
+   "board": 0.85,
+   "campaign": 0.8,
+   "consist": 0.82,
+   "cust": 3,
+   "insider": 0.005,
+   "io": 0.72,
+   "lic": 0.02,
+   "lobby": 3,
+   "patent": 0.58,
+   "pol_risk": 0.1,
+   "rev": 23000,
+   "revolve": 0,
+   "std": 0.45,
+   "sub_type": "tax_credit",
+   "subst": 0.4,
+   "supp": 0,
+   "tenure": 4,
+   "track": 0.88
+  },
+  "FSLR": {
+   "board": 0.8,
+   "campaign": 0.3,
+   "consist": 0.82,
+   "cust": 2,
+   "insider": 0.01,
+   "io": 0.68,
+   "lic": 0.05,
+   "lobby": 1.8,
+   "patent": 0.7,
+   "pol_risk": 0.15,
+   "rev": 3500,
+   "revolve": 1,
+   "std": 0.35,
+   "sub_type": "tax_credit",
+   "subst": 0.3,
+   "supp": 0,
+   "tenure": 8,
+   "track": 0.85
+  },
+  "GEV": {
+   "board": 0.8,
+   "campaign": 1,
+   "consist": 0.6,
+   "cust": 2,
+   "insider": 0.001,
+   "io": 0.65,
+   "lic": 0.02,
+   "lobby": 4,
+   "patent": 0.62,
+   "pol_risk": 0.15,
+   "rev": 35000,
+   "revolve": 2,
+   "std": 0.4,
+   "sub_type": "tax_credit",
+   "subst": 0.45,
+   "supp": 0,
+   "tenure": 2,
+   "track": 0.7
+  },
+  "GFS": {
+   "board": 0.7,
+   "campaign": 0.2,
+   "consist": 0.65,
+   "cust": 2,
+   "insider": 0.05,
+   "io": 0.62,
+   "lic": 0.01,
+   "lobby": 1.5,
+   "patent": 0.45,
+   "pol_risk": 0.05,
+   "rev": 7400,
+   "revolve": 0,
+   "std": 0.35,
+   "sub_type": "grant",
+   "subst": 0.5,
+   "supp": 2,
+   "tenure": 6,
+   "track": 0.75
+  },
+  "INTC": {
+   "board": 0.82,
+   "campaign": 1.2,
+   "consist": 0.35,
+   "cust": 0,
+   "insider": 0.001,
+   "io": 0.72,
+   "lic": 0.03,
+   "lobby": 7.5,
+   "patent": 0.65,
+   "pol_risk": 0.05,
+   "rev": 54000,
+   "revolve": 2,
+   "std": 0.5,
+   "sub_type": "grant",
+   "subst": 0.6,
+   "supp": 3,
+   "tenure": 1,
+   "track": 0.55
+  },
+  "LIN": {
+   "board": 0.82,
+   "campaign": 0.5,
+   "consist": 0.88,
+   "cust": 3,
+   "insider": 0.002,
+   "io": 0.75,
+   "lic": 0.02,
+   "lobby": 2.5,
+   "patent": 0.55,
+   "pol_risk": 0.1,
+   "rev": 33000,
+   "revolve": 0,
+   "std": 0.3,
+   "sub_type": "tax_credit",
+   "subst": 0.3,
+   "supp": 0,
+   "tenure": 6,
+   "track": 0.9
+  },
+  "LRCX": {
+   "board": 0.82,
+   "campaign": 0.2,
+   "consist": 0.86,
+   "cust": 6,
+   "insider": 0.003,
+   "io": 0.87,
+   "lic": 0.03,
+   "lobby": 1.5,
+   "patent": 0.82,
+   "pol_risk": 0.05,
+   "rev": 17000,
+   "revolve": 0,
+   "std": 0.5,
+   "sub_type": "none",
+   "subst": 0.22,
+   "supp": 0,
+   "tenure": 8,
+   "track": 0.9
+  },
+  "MCHP": {
+   "board": 0.75,
+   "campaign": 0.1,
+   "consist": 0.6,
+   "cust": 1,
+   "insider": 0.02,
+   "io": 0.52,
+   "lic": 0.01,
+   "lobby": 0.5,
+   "patent": 0.4,
+   "pol_risk": 0.05,
+   "rev": 5600,
+   "revolve": 0,
+   "std": 0.3,
+   "sub_type": "grant",
+   "subst": 0.6,
+   "supp": 1,
+   "tenure": 4,
+   "track": 0.72
+  },
+  "MU": {
+   "board": 0.78,
+   "campaign": 0.4,
+   "consist": 0.7,
+   "cust": 3,
+   "insider": 0.003,
+   "io": 0.78,
+   "lic": 0.02,
+   "lobby": 2.5,
+   "patent": 0.72,
+   "pol_risk": 0.05,
+   "rev": 25000,
+   "revolve": 0,
+   "std": 0.6,
+   "sub_type": "grant",
+   "subst": 0.35,
+   "supp": 2,
+   "tenure": 7,
+   "track": 0.82
+  },
+  "NEE": {
+   "board": 0.82,
+   "campaign": 1.5,
+   "consist": 0.8,
+   "cust": 0,
+   "insider": 0.003,
+   "io": 0.6,
+   "lic": 0.01,
+   "lobby": 5,
+   "patent": 0.3,
+   "pol_risk": 0.1,
+   "rev": 28000,
+   "revolve": 1,
+   "std": 0.2,
+   "sub_type": "tax_credit",
+   "subst": 0.5,
+   "supp": 2,
+   "tenure": 3,
+   "track": 0.85
+  },
+  "PLUG": {
+   "board": 0.7,
+   "campaign": 0.3,
+   "consist": 0.25,
+   "cust": 0,
+   "insider": 0.01,
+   "io": 0.25,
+   "lic": 0.01,
+   "lobby": 2,
+   "patent": 0.2,
+   "pol_risk": 0.15,
+   "rev": 900,
+   "revolve": 1,
+   "std": 0.1,
+   "sub_type": "tax_credit",
+   "subst": 0.7,
+   "supp": 0,
+   "tenure": 25,
+   "track": 0.3
+  },
+  "TSM": {
+   "board": 0.67,
+   "campaign": 0.3,
+   "consist": 0.9,
+   "cust": 5,
+   "insider": 0.001,
+   "io": 0.92,
+   "lic": 0.01,
+   "lobby": 2,
+   "patent": 0.88,
+   "pol_risk": 0.05,
+   "rev": 80000,
+   "revolve": 0,
+   "std": 0.4,
+   "sub_type": "grant",
+   "subst": 0.15,
+   "supp": 2,
+   "tenure": 6,
+   "track": 0.95
+  },
+  "TXN": {
+   "board": 0.85,
+   "campaign": 0.5,
+   "consist": 0.85,
+   "cust": 2,
+   "insider": 0.01,
+   "io": 0.7,
+   "lic": 0.02,
+   "lobby": 3,
+   "patent": 0.6,
+   "pol_risk": 0.05,
+   "rev": 18000,
+   "revolve": 0,
+   "std": 0.4,
+   "sub_type": "grant",
+   "subst": 0.45,
+   "supp": 1,
+   "tenure": 5,
+   "track": 0.88
+  }
+ },
+ "US_SUB": {
+  "GFS": [
+   [
+    "2024-Q1",
+    1500,
+    1600,
+    200
+   ],
+   [
+    "2025-Q1",
+    1500,
+    1600,
+    800
+   ]
+  ],
+  "INTC": [
+   [
+    "2023-Q3",
+    8500,
+    11000,
+    500
+   ],
+   [
+    "2024-Q1",
+    8500,
+    11000,
+    3000
+   ],
+   [
+    "2025-Q1",
+    8500,
+    11000,
+    8700
+   ]
+  ],
+  "MCHP": [
+   [
+    "2024-Q3",
+    162,
+    0,
+    20
+   ]
+  ],
+  "MU": [
+   [
+    "2024-Q2",
+    6100,
+    7500,
+    1000
+   ],
+   [
+    "2025-Q2",
+    6100,
+    7500,
+    4500
+   ]
+  ],
+  "TSM": [
+   [
+    "2024-Q2",
+    6600,
+    5000,
+    1000
+   ],
+   [
+    "2025-Q2",
+    6600,
+    5000,
+    5200
+   ]
+  ],
+  "TXN": [
+   [
+    "2024-Q3",
+    1600,
+    0,
+    100
+   ]
+  ]
+ }
+}
