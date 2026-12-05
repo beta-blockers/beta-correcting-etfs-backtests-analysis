@@ -3,8 +3,10 @@
 import argparse
 import base64
 import csv
+import json
 from collections import defaultdict
 from datetime import date
+from hashlib import sha256
 from html.parser import HTMLParser
 from math import erfc, isclose, sqrt
 from pathlib import Path
@@ -277,10 +279,91 @@ def replay_checks():
     print('Replayed 385 monthly marks, 1,512 holdings, five selected checks, 12 matched comparisons and three ledger vintages.')
 
 
+def check_replication_snapshot():
+    from bta.paths import SNAPSHOT, VENDOR
+
+    if VENDOR.resolve() == SNAPSHOT:
+        manifest = (SNAPSHOT / 'SHA256SUMS').read_text(encoding='utf-8').splitlines()
+        for line in manifest:
+            expected, path = line.split('  ', 1)
+            assert sha256((SNAPSHOT / path).read_bytes()).hexdigest() == expected, path
+
+
+def check_published_regional(reference, accounts, statistics, reviews, periods):
+    """Verify the rounded levels, returns and examples against the published article."""
+    from bta.regional import display_date
+
+    marks = 0
+    stats = {(r['region'], r['window'], r['portfolio']): r for r in statistics}
+    for window, chart in reference['europe_chart'].items():
+        for portfolio, levels in chart['s'].items():
+            account = 'equal' if portfolio == 'bench' else portfolio
+            field = 'BenchmarkNAV' if portfolio == 'bench' else 'NAV'
+            rows = accounts['EU', window, account]['monthly']
+            assert chart['start'] == rows[0]['date'], (window, portfolio)
+            assert chart['d'] == [display_date(r['date']) for r in rows], (window, portfolio)
+            assert levels == [round(r[field], 2) for r in rows], (window, portfolio)
+            marks += len(levels)
+
+            record = stats['EU', window, portfolio]
+            t = record['t_nw']
+            observed = dict(cumulative_pct=f'{record["total_return"] * 100:.2f}',
+                            annualized_pct=f'{record["CAGR"] * 100:.2f}',
+                            t_nw=f'{t:.2f}' if t != '' else '', p_nominal=nominal(t) if t != '' else '')
+            assert observed == reference['europe_table'][window][portfolio], (window, portfolio, observed)
+
+    by_review = {(r['ticker'], r['date']): r for r in reviews}
+    for expected in reference['stock_reviews']:
+        row = by_review[expected['ticker'], expected['date']]
+        for field, value in expected.items():
+            observed = f'{row[field]:.3f}' if field in ('score', 'q25', 'q50') else row[field]
+            assert observed == value, (row['ticker'], row['date'], field, observed, value)
+    spans = defaultdict(list)
+    for row in periods:
+        spans[row['ticker']].append([row['entry_review'], row['end_date']])
+    assert dict(spans) == reference['holding_periods'], spans
+    return marks
+
+
+def regional_checks(output=None):
+    from bta.regional import export_ledgers, monthly_ledger, return_metrics, run_accounts, stock_examples
+
+    directory = ROOT / 'evidence' / 'regional'
+    accounts, gate, audit = run_accounts()
+    reviews, periods = stock_examples(accounts)
+    statistics = return_metrics(accounts)
+    tables = dict(monthly=monthly_ledger(accounts), statistics=statistics, stock_reviews=reviews,
+                  holding_periods=periods, audit=audit)
+    for name, key in (
+        ('monthly', ('region', 'window', 'portfolio', 'date')),
+        ('statistics', ('region', 'window', 'portfolio')),
+        ('stock_reviews', ('region', 'ticker', 'date')),
+        ('holding_periods', ('region', 'ticker', 'entry_review')),
+        ('audit', ('region', 'window', 'portfolio')),
+    ):
+        compare_rows(tables[name], read_csv(directory / f'{name}.csv'), key)
+
+    reference = json.loads((directory / 'published_reference.json').read_text(encoding='utf-8'))
+    marks = check_published_regional(reference, accounts, statistics, reviews, periods)
+    print(f'Replayed {len(accounts)} regional accounts ({len(tables["monthly"]):,} monthly ledger rows).')
+    print(f'Matched {marks:,} published European chart levels and both sets of Table 2 statistics, '
+          f'and verified {len(periods)} stock holding periods and the cited reviews.')
+    if output is not None:
+        export_ledgers(output, accounts, gate, tables)
+        print(f'Wrote the regional ledgers to {output}.')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--replay', action='store_true', help='also run the frozen trade and eligibility models')
+    parser.add_argument('--replay', action='store_true', help='also replay the capped and regional accounts')
+    parser.add_argument('--regional', action='store_true', help='also replay the regional accounts and stock examples')
+    parser.add_argument('--regional-output', type=Path, metavar='DIRECTORY',
+                        help='replay the regional accounts and export the full ledgers')
     args = parser.parse_args()
     report_checks()
+    if args.replay or args.regional or args.regional_output is not None:
+        check_replication_snapshot()
     if args.replay:
         replay_checks()
+    if args.replay or args.regional or args.regional_output is not None:
+        regional_checks(args.regional_output)

@@ -1,2 +1,3 @@
 /docs/index.html -text
 /evidence/capped/selected_paths.csv -text
+/replay/vendor/replication/** -text
