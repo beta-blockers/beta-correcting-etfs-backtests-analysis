@@ -8,7 +8,7 @@ This repository contains the published report, the evidence behind its numbers, 
 | --- | --- |
 | [docs/index.html](docs/index.html) | Self-contained report for GitHub Pages. Opening the downloaded file gives the same charts and tables offline. |
 | [evidence/capped](evidence/capped) | Monthly returns and matched baskets, stock rankings, issuer weights, disclosure dates, and sensitivity results behind the report. |
-| [evidence/regional](evidence/regional) | Pooled U.S. and European replays, including the December 2022 European switch and the Micron, Intel and GlobalFoundries reviews in the Public Invest report. |
+| [evidence/regional](evidence/regional) | Pooled U.S. and European replays, including the December 2022 European switch and the Micron, Intel and GlobalFoundries reviews in [“beta-correcting” ETFs](https://beta-blockers.github.io/beta-correcting-invest-public/). |
 | [evidence/audit](evidence/audit) | Linked protocol audit with dated eligibility, matched controls, materials coverage and pooled US results. |
 | [replay](replay) | Model code, frozen inputs and the bundled price and accounting engine. |
 | [verify.py](verify.py) | Recalculates the report tables from the evidence and checks the embedded CSV. An optional full replay runs the trading model. |
